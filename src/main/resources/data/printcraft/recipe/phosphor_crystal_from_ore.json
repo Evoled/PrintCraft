@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": {
+    "tag": "c:ores/phosphor"
+  },
+  "result": {
+    "id": "printcraft:phosphor_crystal"
+  },
+  "experience": 0.3,
+  "cookingtime": 200
+}

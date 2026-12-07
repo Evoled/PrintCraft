@@ -1,0 +1,485 @@
+{
+  "chapters": [
+    {
+      "title": "Welcome",
+      "icon": "printcraft:guide_book",
+      "pages": [
+        {
+          "items": [
+            "printcraft:guide_book"
+          ],
+          "text": "# PrintCraft\nBuild real 3D printers, slice G-code, scan the world and print it back out.\n\nUse the list on the left to jump to a chapter. Turn pages with the arrows, the scroll wheel, or A/D and the arrow keys.\n\nThe book remembers where you left off."
+        }
+      ]
+    },
+    {
+      "title": "Your first printer",
+      "icon": "printcraft:basic_printer",
+      "pages": [
+        {
+          "items": [
+            "printcraft:basic_printer_kit",
+            "printcraft:basic_printer",
+            "printcraft:pro_printer"
+          ],
+          "text": "# Ordering a printer\nCrafting a printer gives you a shipping box. Right-click it to unbox the printer plus a starter kit: nozzles, a hotend, a build plate, spools and a power source.\n\nPrinters face you when placed."
+        },
+        {
+          "items": [
+            "printcraft:nozzle_0_4",
+            "printcraft:hotend",
+            "printcraft:textured_pei",
+            "printcraft:pla_spool"
+          ],
+          "text": "# Filling the slots\n- Nozzle: sets the detail.\n- Hotend: wears while hot.\n- Bed plate: decides how well the print sticks.\n- Filament: the spool to print with.\n- Output: the finished part.\n\nFuel or electricity heats the nozzle and bed."
+        },
+        {
+          "items": [],
+          "text": "# Starting a print\nOpen the Files tab, pick a G-code file from the gcode folder and press Load, then Start. The printer heats, levels (or checks your levelling) and lays a purge line before printing."
+        }
+      ]
+    },
+    {
+      "title": "Printer tiers",
+      "icon": "printcraft:industrial_printer",
+      "pages": [
+        {
+          "items": [
+            "printcraft:basic_printer",
+            "printcraft:pro_printer",
+            "printcraft:industrial_printer",
+            "printcraft:toolchanger_printer"
+          ],
+          "text": "# The four desktop tiers\n- Basic: cantilever, 16 detail, single colour, no ABS.\n- Pro: bed-slinger, 24 detail, one AMS.\n- Industrial: enclosed CoreXY, 32 detail, two AMS, auto-levelling, spaghetti camera.\n- Tool Changer: four heads, no purge waste, camera."
+        },
+        {
+          "items": [],
+          "text": "# Manual vs automatic\nThe Basic and Pro are levelled by hand and are a bit fussier about the first layer. A Glue Stick helps a lot on these.\n\nThe Industrial and Tool Changer probe the bed themselves."
+        }
+      ]
+    },
+    {
+      "title": "Filament",
+      "icon": "printcraft:pla_spool",
+      "pages": [
+        {
+          "items": [
+            "printcraft:pla_spool",
+            "printcraft:petg_spool",
+            "printcraft:abs_spool",
+            "printcraft:tpu_spool"
+          ],
+          "text": "# Materials\n- PLA: easy, 190-230 C nozzle.\n- PETG: glossy, 230-260 C.\n- ABS: matte, 245-280 C, likes an enclosure.\n- TPU: rubbery, prints at half speed.\n\nDye a spool in the crafting grid like leather armour."
+        },
+        {
+          "items": [
+            "printcraft:metal_spool",
+            "printcraft:mineral_spool",
+            "printcraft:carbon_spool",
+            "printcraft:carbon_fibre"
+          ],
+          "text": "# Filled filaments\nCraft a plain spool with 1-4 of the same filler:\n- any ingot: Metal-fill\n- any gem or dust: Gem-fill\n- carbon fibre: Carbon-fibre PETG\n\nFilled filaments are abrasive: they wear brass nozzles 5x faster. Use hardened steel nozzles."
+        },
+        {
+          "items": [
+            "printcraft:filament_dryer",
+            "printcraft:filament_dryer_quad"
+          ],
+          "text": "# Moisture\nFilament soaks up moisture. Wet filament strings and sticks worse. Dry it in a Filament Dryer, or leave it in an AMS."
+        }
+      ]
+    },
+    {
+      "title": "Plates, glue and removal",
+      "icon": "printcraft:glue_stick",
+      "pages": [
+        {
+          "items": [
+            "printcraft:cool_plate",
+            "printcraft:textured_pei",
+            "printcraft:smooth_pei",
+            "printcraft:engineering"
+          ],
+          "text": "# Bed plates\n- Cool Plate: PLA, TPU\n- Textured PEI: PETG, good for everything\n- Smooth PEI: PLA\n- Engineering: ABS\n\nThe Device tab shows the expected first-layer adhesion."
+        },
+        {
+          "items": [
+            "printcraft:glue_stick"
+          ],
+          "text": "# Glue Stick\nRight-click a printer that has a plate to apply a coat of glue. It boosts adhesion for the next 3 prints, so prints come loose far less often. It's most useful on the hand-levelled Basic and Pro.\n\nRecipe: slime ball + paper + stick."
+        },
+        {
+          "items": [
+            "printcraft:plate_scraper"
+          ],
+          "text": "# Taking parts off\nWhen a print finishes it stays on the bed. Take it from the output slot, sneak-click with an empty hand, or use a Plate Scraper.\n\nBy hand it can stick: smooth and cool plates grip hardest, textured PEI lets go easily, glue holds it tighter, and a hot bed makes it much harder. Let the bed cool. The scraper always works."
+        }
+      ]
+    },
+    {
+      "title": "Nozzles and detail",
+      "icon": "printcraft:nozzle_0_4",
+      "pages": [
+        {
+          "items": [
+            "printcraft:nozzle_0_1",
+            "printcraft:nozzle_0_2",
+            "printcraft:nozzle_0_4",
+            "printcraft:nozzle_0_6",
+            "printcraft:nozzle_0_8"
+          ],
+          "text": "# Nozzle sizes\n- 0.1 mm: 64 detail, Delta printers only\n- 0.2 mm: 32 detail, 0.5x speed\n- 0.4 mm: 16 detail\n- 0.6 mm: 12 detail, 1.6x\n- 0.8 mm: 8 detail, 2.4x\n\nThe printer's tier caps the detail."
+        },
+        {
+          "items": [
+            "printcraft:steel_blend",
+            "printcraft:hardened_steel_ingot",
+            "printcraft:hardened_nozzle_0_4"
+          ],
+          "text": "# Hardened steel\nIron + coal + flint makes Steel Blend. Blast it into a Hardened Steel Ingot. Steel from other mods works too.\n\nHardened nozzles last 6x longer and ignore abrasive filament."
+        }
+      ]
+    },
+    {
+      "title": "AMS and colours",
+      "icon": "printcraft:ams",
+      "pages": [
+        {
+          "items": [
+            "printcraft:ams",
+            "printcraft:ams_kit"
+          ],
+          "text": "# AMS\nPlace an AMS touching a Pro, Industrial or Tool Changer. Slots feed tools T1-T4 (a second AMS gives T5-T8). Colour swaps purge a little plastic.\n\nThe AMS slowly dries its spools."
+        },
+        {
+          "items": [
+            "printcraft:color_mixer",
+            "printcraft:prismatic_shard"
+          ],
+          "text": "# Colour Mixer\nRight-click an AMS-capable printer to fit it. Load cyan, magenta, yellow and white in the AMS and the mixer can blend almost any colour. Black is optional.\n\nSneak-click with an empty hand to take it off.\n\nA printer with a mixer makes no purge waste."
+        }
+      ]
+    },
+    {
+      "title": "Slicer computer",
+      "icon": "printcraft:slicer_workstation",
+      "pages": [
+        {
+          "items": [
+            "printcraft:slicer_workstation",
+            "printcraft:laptop",
+            "printcraft:flash_drive"
+          ],
+          "text": "# Slicing\nOpen a file, paint it with Brush, Fill or Layer tools, map colours with Remap and press Send to printer.\n\nThe Devices tab (Tab key) lists every printer within 32 blocks and controls them remotely."
+        },
+        {
+          "items": [],
+          "text": "# Files\nSave models to the PC (24 files), a Flash Drive (8 files), or a CC floppy. Copy moves files between them.\n\nFiles save as PrintCraft G-code: real G-code that other programs can print, with the full model (colours, detail, life-size) hidden in comments at the top, so nothing is lost.\n\n# Export Module\nRight-click a computer or laptop with an Export Module to install it. An Export button appears next to Send to printer: pick 3MF (full colour), STL (one colour) or OBJ, pick a size, then pick where it goes: the game's printcraft_exports folder, this PC, or the Flash Drive. Files saved to the PC or drive sit next to their saved files, ready for Bambu Studio, OrcaSlicer, PrusaSlicer or Cura.\n\nRemap works like a desktop slicer: pick a filament slot, or a MIX blend, for each colour."
+        },
+        {
+          "items": [
+            "printcraft:slicer_workstation",
+            "printcraft:laptop"
+          ],
+          "text": "# Floppies\nWith CC:Tweaked, right-click the computer with a floppy to use it like a USB drive: its G-code files show as Floppy.\n\nThe laptop has no floppy slot, but both read a floppy in a Disk Drive placed next to them (shown as Disk)."
+        },
+        {
+          "items": [
+            "printcraft:slicer_workstation",
+            "printcraft:flash_drive"
+          ],
+          "text": "# Storage and network\nFiles live in saves/<world>/printcraft/: computers/<id> and drives/<id>. Copy G-code in and it appears.\n\nEvery printer, computer and scanner gets a unique MAC and a name when placed. Change them from the computer's Network button or the Delta XL's Network tab."
+        },
+        {
+          "items": [
+            "printcraft:slicer_workstation"
+          ],
+          "text": "# Editing models\nWith a Pro printer or better selected, the slicer can change the model's shape:\n- + adds voxels on the surface you click\n- − carves them away\n- ■ places a cube, sphere or cylinder (click again to switch)\n\n− and + set the size. Ctrl+Z undoes."
+        }
+      ]
+    },
+    {
+      "title": "3D Scanner",
+      "icon": "printcraft:scanner_3d",
+      "pages": [
+        {
+          "items": [
+            "printcraft:scanner_3d",
+            "printcraft:prismatic_shard"
+          ],
+          "text": "# Desktop scanner\nScans one thing sitting on it:\n- Item mode: an item in the scan slot, or a block placed on top of the scanner.\n- Mob mode: a mob or player standing on the platform. Needs an Entity Scan Upgrade.\n\nScans go to a CC floppy, or a Flash Drive."
+        },
+        {
+          "items": [
+            "printcraft:entity_scan_upgrade"
+          ],
+          "text": "# Entity Scan Upgrade\nRight-click the desktop scanner with it to unlock Mob mode. Skins are sampled pixel by pixel, so faces, armour and skin details come through.\n\nRecipe: spyglass, ender pearl, redstone and gold nuggets."
+        },
+        {
+          "items": [
+            "printcraft:replica"
+          ],
+          "text": "# Replicas\nPrint a scanned item and you get a replica: it looks exactly like the real thing but does nothing. TPU ones squeak."
+        },
+        {
+          "text": "# Placing prints\nPrints and statues turn to face you when placed. Sneak + right-click with an empty hand to turn one a step."
+        }
+      ]
+    },
+    {
+      "title": "Area Scanner",
+      "icon": "printcraft:area_scanner",
+      "pages": [
+        {
+          "items": [
+            "printcraft:area_scanner",
+            "printcraft:scan_marker"
+          ],
+          "text": "# Area Scanner\nA lidar tower for scanning structures. Place two Scan Markers at opposite corners of a build, within 48 blocks of the scanner."
+        },
+        {
+          "items": [
+            "printcraft:scan_marker"
+          ],
+          "text": "# Linking markers\nAny of these works:\n- Place a marker near a scanner that needs one: it links itself.\n- Open the scanner and press Auto-link: the two nearest markers link.\n- Right-click the scanner holding a Scan Marker.\n- Right-click a marker with an empty hand, then right-click the scanner.\n\nThe X button unlinks both."
+        },
+        {
+          "items": [],
+          "text": "# Live view\nThe console rescans the box Fast (0.5s), Normal (1s), Slow (3s) or Paused. Voxels that changed flash cyan, and the stats show what was added or removed.\n\nDrag to orbit, scroll to zoom, right-click to reset the view.\n\nDetail: 1:1 up to 32 a side, 2x up to 16, 4x up to 8."
+        },
+        {
+          "items": [
+            "printcraft:entity_scan_upgrade"
+          ],
+          "text": "# Entities\nFit an Entity Scan Upgrade (right-click the Area Scanner with it) and mobs and players standing in the area are captured too, in their current pose."
+        },
+        {
+          "items": [
+            "printcraft:entity_scan_upgrade",
+            "printcraft:delta_printer"
+          ],
+          "text": "# Entity HD\nWith the upgrade fitted, the Entity HD tab scans one mob or player in the area at 64 detail and life-size. Use the arrows to pick which one.\n\nIt saves to a Flash Drive or floppy and needs a Delta (2 blocks) or Delta XL (3 blocks) with a 0.1 mm nozzle."
+        }
+      ]
+    },
+    {
+      "title": "Large-Format Printer",
+      "icon": "printcraft:large_printer",
+      "pages": [
+        {
+          "items": [
+            "printcraft:large_printer",
+            "printcraft:large_printer_kit",
+            "printcraft:gantry_foot"
+          ],
+          "text": "# 1:1 printing\nBuilds models in the world out of Printed Blocks, one block per voxel. Choose an area of 8, 12, 16 or 32."
+        },
+        {
+          "items": [
+            "printcraft:gantry_foot"
+          ],
+          "text": "# Building the gantry\nIt's a multiblock: four Gantry Feet at the corners of the area.\n\nHold Gantry Feet and see-through ghost feet appear where they belong. Right-click the printer with feet in hand to place them all at once.\n\nOrange outlines mean something is in the way."
+        },
+        {
+          "text": "# Custom zone\nPlace four Gantry Feet at the corners of a rectangle, then sneak + right-click one. The nearest Large-Format printer (within 24 blocks) uses that zone: the biggest square that fits, up to 64."
+        },
+        {
+          "text": "# Printed Structures\nWhen the gantry finishes, the build is packed into a Printed Structure in the output slot.\n\nHold it to see a ghost of where it goes, then right-click. Blocks in the way drop; chests, machines and other storage are left alone, and the structure skips those bits."
+        },
+        {
+          "text": "# Gantry Monitor\nRight-click the controller with it: it rises out of the printer. Sneak + right-click a port with a drive or floppy, or the cradle with a pocket computer or PrintCraft Phone. Sneak + empty hand takes them out. Break it to remove it."
+        },
+        {
+          "text": "# PrintCraft Phone\nNo other mods needed. Dock it in a printer's monitor to pair it, then right-click it anywhere to watch the print and start, pause or cancel it."
+        },
+        {
+          "text": "# Monitor controls\nRight-click the Gantry Monitor: four camera feeds of the build (click one to enlarge), progress, ETA, and start, pause, cancel, speed and supports."
+        },
+        {
+          "text": "# Side screen\nSneak + right-click the monitor with a CC wireless modem or a PrintCraft Antenna. A small screen beside it shows a live dashboard.\n\nWith CC: computers draw on it with require('printcraft.screen') on channel 7310. Phones can post notes to it."
+        }
+      ]
+    },
+    {
+      "title": "Delta printers",
+      "icon": "printcraft:delta_printer",
+      "pages": [
+        {
+          "items": [
+            "printcraft:delta_printer",
+            "printcraft:delta_xl_printer"
+          ],
+          "text": "# Kossel-style deltas\nThree towers, three carriages and six arms move the hot end over a round bed. They print at 64 detail with the 0.1 mm Micro Nozzle, and can make life-size statues.\n- Delta: 1x1, 4 blocks tall. Statues up to 2 blocks (players, zombies, villagers).\n- Delta XL: 3x3, 5 blocks tall. Statues up to 3 blocks (endermen, golems, horses)."
+        },
+        {
+          "items": [
+            "printcraft:nozzle_0_1",
+            "printcraft:hardened_nozzle_0_1"
+          ],
+          "text": "# 0.1 mm Micro Nozzle\nA 0.2 mm nozzle, a diamond and an amethyst shard. 64 detail, but only the Delta printers can drive it. Slow (0.25x) but lasts a long time.\n\nOn other printers it works like a 0.2 mm."
+        },
+        {
+          "items": [
+            "printcraft:delta_printer"
+          ],
+          "text": "# Placing\nThe whole frame must be clear when you place it. The frame is solid but invisible; click any part to open the printer. Breaking any part breaks the whole printer.\n\nCables, generators and an AMS can connect to any block of the frame (an AMS against the bottom)."
+        },
+        {
+          "items": [
+            "printcraft:printed_model"
+          ],
+          "text": "# Life-size statues\nScan a mob or player with the Area Scanner's Entity HD mode, open it on the computer and send it to a Delta.\n\nThe finished statue places at full size. Clear the space above it first. A statue uses (size x size x size) times as much plastic per voxel."
+        },
+        {
+          "items": [
+            "printcraft:delta_xl_printer",
+            "printcraft:flash_drive",
+            "printcraft:color_mixer"
+          ],
+          "text": "# Built-in AMS and mixer\nBoth Deltas have a 4-spool AMS built onto the top of the frame and a CMYKW Colour Mixer in the head. Put cyan, magenta, yellow and white in the four slots. Another AMS beside it adds T5-T8 (black, spares).\n\nThe Delta XL also has a monitor with three ports for Flash Drives or floppies. Open its Monitor tab, pick a file and press Print."
+        },
+        {
+          "text": "# Big-printer parts\nThe Delta XL needs a High-Flow Hotend. The Large-Format gantry needs a Gantry Hotend and a Gantry Nozzle.\n\nThey're made from Reinforced Alloy (hardened steel + netherite scrap) and printed parts: print 'Part - Fan Duct' and 'Part - Gantry Bracket' from the gcode folder in ABS, PETG or Carbon, with no defects."
+        }
+      ]
+    },
+    {
+      "title": "Things that go wrong",
+      "icon": "printcraft:plastic_scrap",
+      "pages": [
+        {
+          "items": [],
+          "text": "# Defects\n- Stringing: wet filament, too hot, or a worn nozzle.\n- Blobs: nozzle under 15%.\n- Under-extrusion: nozzle under 8%.\n- Layer shift: Ludicrous speed.\n- Spaghetti: nobody within 24 blocks, or a dying nozzle.\n\nDefects stay on the finished part."
+        },
+        {
+          "items": [
+            "printcraft:plate_scraper"
+          ],
+          "text": "# Failures\nA print can come loose in the first layers. It leaves a tangle on the bed: scrape it off to get the plastic back.\n\nIndustrial and Tool Changer cameras pause on spaghetti."
+        },
+        {
+          "text": "# Supports\nA voxel with nothing under it, or under its four neighbours, is an overhang: steeper than 45 degrees.\n\nWithout supports, overhangs sag and can curl up into the nozzle, causing a layer shift.\n\nTurn on Supports with the button by Tools on the slicer computer, or in the printer's Files tab. They print in a paler colour of the same filament, cost about a third of the plastic, and snap off into the waste chute at the end."
+        }
+      ]
+    },
+    {
+      "title": "Power",
+      "icon": "printcraft:generator",
+      "pages": [
+        {
+          "items": [
+            "printcraft:generator",
+            "printcraft:solar_panel",
+            "printcraft:power_cable",
+            "printcraft:floor_cable"
+          ],
+          "text": "# Electricity\n- Generator: burns fuel, 40 E/t.\n- Solar panel: 12 E/t in daylight.\n- Power Cable, or Floor Cable bundles you can walk over.\n\nTeam Reborn Energy machines from other mods work too."
+        },
+        {
+          "items": [
+            "printcraft:battery",
+            "printcraft:creative_battery"
+          ],
+          "text": "# Batteries\nA Battery stores 1 ME. It charges from generators and panels and powers printers on its cable run, so solar printers keep going at night. It keeps its charge when broken.\n\nThe Creative Battery (creative menu only) never runs out."
+        },
+        {
+          "items": [
+            "printcraft:floor_cable"
+          ],
+          "text": "# Cable bundles\nFloor cable bundles stick to floors, walls and ceilings: click the surface.\n- Runs drape over outside edges to a run on the next face.\n- They climb inside corners where a floor meets a wall.\n- Click a wall beside a bundle lying on the floor to make it turn up that wall.\n- A stem goes up into a boxed cable or machine above.\n\nCables connect to any part of a Delta's frame."
+        }
+      ]
+    },
+    {
+      "title": "Recycling",
+      "icon": "printcraft:grinder",
+      "pages": [
+        {
+          "items": [
+            "printcraft:grinder",
+            "printcraft:plastic_pellets",
+            "printcraft:filament_extruder",
+            "printcraft:empty_spool"
+          ],
+          "text": "# Closing the loop\nPurges and failures make Plastic Scrap. The Grinder turns scrap, unwanted prints and replicas into pellets. The Filament Extruder spins pellets back onto an empty spool."
+        }
+      ]
+    },
+    {
+      "title": "ComputerCraft",
+      "icon": "printcraft:laptop",
+      "pages": [
+        {
+          "items": [],
+          "text": "# CC:Tweaked\nA computer next to a printer gets a printcraft_printer peripheral.\n\nprint3d disk/name.gcode --wait\n\nThe 3D scanner can write scans straight onto floppy disks."
+        }
+      ]
+    },
+    {
+      "title": "Settings",
+      "icon": "printcraft:guide_book",
+      "pages": [
+        {
+          "items": [],
+          "text": "# config/printcraft.toml\nEvery setting has a comment in the file. Change it and restart.\n- log_banner, require_power, print_speed\n- print_defects, spaghetti, unattended range and chance\n- purge_waste, filament_moisture, part_wear\n- prismatic_shard_loot, laptop_crash_odds\n\nCreative spools are in the creative menu, one per material. They never run out and count as every colour: a tool prints whatever colour the model needs, and a Colour Mixer takes one as all its feeds."
+        }
+      ]
+    },
+    {
+      "title": "Glow & UV",
+      "icon": "printcraft:uv_flashlight",
+      "pages": [
+        {
+          "items": [
+            "printcraft:glow_powder",
+            "printcraft:pla_spool"
+          ],
+          "text": "# Glow-in-the-dark filament\nAny filament - PLA, PETG, ABS, TPU, even metal or gem fill - can be made glow-in-the-dark: put the spool in a crafting grid with 1 to 4 Glow Powder (or glow ink sacs). It keeps its colour, just a touch paler.\n\nPrints made with it soak up light and then glow in the dark, fading slowly over several minutes."
+        },
+        {
+          "items": [
+            "printcraft:printed_model"
+          ],
+          "text": "# Charging\n- Daylight under the open sky charges fully.\n- Torches and lamps close by charge part-way.\n- UV light charges instantly.\n\nThis works for placed prints, full-size printed blocks, prints held in your hand and prints dropped on the ground. In a chest they just fade. A charged print gives off a little real light."
+        },
+        {
+          "items": [
+            "printcraft:uv_flashlight",
+            "printcraft:uv_led"
+          ],
+          "text": "# UV Flashlight\nA handheld blacklight. Right-click (or press F / L while holding it) to switch it on. Point it at glow prints to charge them on the spot - it also charges glow prints lying on the ground and the one in your other hand.\n\nWith Veil installed it casts a real violet beam."
+        },
+        {
+          "items": [
+            "printcraft:uv_lamp"
+          ],
+          "text": "# UV Lamp\nA blacklight tube for walls, floors and ceilings. While on it charges every glow print in front of it, up to 7 blocks away, and the glow prints players carry in its light.\n\nRight-click to switch it; a redstone signal turns it off."
+        }
+      ]
+    },
+    {
+      "title": "Ores",
+      "icon": "printcraft:phosphor_ore",
+      "pages": [
+        {
+          "items": [
+            "printcraft:phosphor_ore",
+            "printcraft:deepslate_phosphor_ore",
+            "printcraft:phosphor_crystal",
+            "printcraft:glow_powder"
+          ],
+          "text": "# Phosphor\nFound across the Overworld from y -32 to 80, most common around y 24, in stone and deepslate. The ore glows faintly, so it's easy to spot in caves.\n\nNeeds a stone pickaxe. Drops 2-4 Phosphor Crystals (Fortune gives more). One crystal grinds into 2 Glow Powder."
+        },
+        {
+          "items": [
+            "printcraft:rare_earth_ore",
+            "printcraft:deepslate_rare_earth_ore",
+            "printcraft:raw_rare_earth",
+            "printcraft:rare_earth_ingot"
+          ],
+          "text": "# Rare Earth\nDeeper and scarcer: from the bottom of the world up to y 24, most of it in deepslate, and much of it hidden away from cave walls.\n\nNeeds an iron pickaxe. Drops Raw Rare Earth; smelt or blast it into Rare Earth Ingots, the heart of UV LEDs. Rare earth ingots also work as a metal fill for filament."
+        }
+      ]
+    }
+  ]
+}

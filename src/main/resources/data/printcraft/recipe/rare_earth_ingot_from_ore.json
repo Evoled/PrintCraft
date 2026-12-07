@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": {
+    "tag": "c:ores/rare_earth"
+  },
+  "result": {
+    "id": "printcraft:rare_earth_ingot"
+  },
+  "experience": 0.7,
+  "cookingtime": 200,
+  "group": "rare_earth_ingot"
+}

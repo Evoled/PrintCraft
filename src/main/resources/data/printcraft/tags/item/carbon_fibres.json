@@ -1,0 +1,46 @@
+{
+  "replace": false,
+  "values": [
+    "printcraft:carbon_fibre",
+    {
+      "id": "#c:carbon_fibers",
+      "required": false
+    },
+    {
+      "id": "#c:carbon_fibres",
+      "required": false
+    },
+    {
+      "id": "#c:plates/carbon",
+      "required": false
+    },
+    {
+      "id": "techreborn:carbon_fiber",
+      "required": false
+    },
+    {
+      "id": "techreborn:carbon_mesh",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:carbon_plate",
+      "required": false
+    },
+    {
+      "id": "indrev:carbon_fiber",
+      "required": false
+    },
+    {
+      "id": "ad_astra:carbon_fiber",
+      "required": false
+    },
+    {
+      "id": "oritech:carbon_fibre_strands",
+      "required": false
+    },
+    {
+      "id": "mekanism:hdpe_sheet",
+      "required": false
+    }
+  ]
+}

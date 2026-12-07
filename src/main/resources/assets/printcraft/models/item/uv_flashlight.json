@@ -1,0 +1,14 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "printcraft:item/uv_flashlight"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "printcraft:flashlight": 1
+      },
+      "model": "printcraft:item/uv_flashlight_on"
+    }
+  ]
+}

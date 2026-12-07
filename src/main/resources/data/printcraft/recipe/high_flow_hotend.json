@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " D ",
+    "CHC",
+    " A "
+  ],
+  "key": {
+    "D": {
+      "item": "printcraft:printed_fan_duct"
+    },
+    "C": {
+      "tag": "c:ingots/copper"
+    },
+    "H": {
+      "item": "printcraft:hotend"
+    },
+    "A": {
+      "item": "printcraft:reinforced_alloy"
+    }
+  },
+  "result": {
+    "id": "printcraft:high_flow_hotend",
+    "count": 1
+  }
+}

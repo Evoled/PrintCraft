@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "printcraft:block/slicer_workstation"
+    },
+    "facing=east": {
+      "model": "printcraft:block/slicer_workstation",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "printcraft:block/slicer_workstation",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "printcraft:block/slicer_workstation",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " S ",
+    "SNS",
+    " B "
+  ],
+  "key": {
+    "S": {
+      "tag": "printcraft:steel_ingots"
+    },
+    "N": {
+      "item": "printcraft:nozzle_0_1"
+    },
+    "B": {
+      "item": "minecraft:blaze_powder"
+    }
+  },
+  "result": {
+    "id": "printcraft:hardened_nozzle_0_1",
+    "count": 1
+  }
+}

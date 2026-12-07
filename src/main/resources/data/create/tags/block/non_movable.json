@@ -1,0 +1,29 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "printcraft:large_printer",
+      "required": false
+    },
+    {
+      "id": "printcraft:delta_printer",
+      "required": false
+    },
+    {
+      "id": "printcraft:delta_xl_printer",
+      "required": false
+    },
+    {
+      "id": "printcraft:printer_frame",
+      "required": false
+    },
+    {
+      "id": "printcraft:gantry_monitor_block",
+      "required": false
+    },
+    {
+      "id": "printcraft:gantry_foot",
+      "required": false
+    }
+  ]
+}

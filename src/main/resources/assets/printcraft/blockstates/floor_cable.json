@@ -1,0 +1,2490 @@
+{
+ "multipart": [
+  {
+   "when": {
+    "face": "down",
+    "n": "side|wrap"
+   },
+   "apply": [
+    {
+     "model": "printcraft:block/floor_cable/arm_plain_r0",
+     "weight": 3
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_a_r0",
+     "weight": 3
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_b_r0",
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_c_r0",
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_d_r0",
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_e_r0"
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_f_r0"
+    }
+   ]
+  },
+  {
+   "when": {
+    "face": "down",
+    "n": "wrap"
+   },
+   "apply": {
+    "model": "printcraft:block/floor_cable/wrap_r0"
+   }
+  },
+  {
+   "when": {
+    "face": "down",
+    "bend": "n"
+   },
+   "apply": {
+    "model": "printcraft:block/floor_cable/riser_r0"
+   }
+  },
+  {
+   "when": {
+    "face": "down",
+    "e": "side|wrap"
+   },
+   "apply": [
+    {
+     "model": "printcraft:block/floor_cable/arm_plain_r90",
+     "weight": 3
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_a_r90",
+     "weight": 3
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_b_r90",
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_c_r90",
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_d_r90",
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_e_r90"
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_f_r90"
+    }
+   ]
+  },
+  {
+   "when": {
+    "face": "down",
+    "e": "wrap"
+   },
+   "apply": {
+    "model": "printcraft:block/floor_cable/wrap_r90"
+   }
+  },
+  {
+   "when": {
+    "face": "down",
+    "bend": "e"
+   },
+   "apply": {
+    "model": "printcraft:block/floor_cable/riser_r90"
+   }
+  },
+  {
+   "when": {
+    "face": "down",
+    "s": "side|wrap"
+   },
+   "apply": [
+    {
+     "model": "printcraft:block/floor_cable/arm_plain_r180",
+     "weight": 3
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_a_r180",
+     "weight": 3
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_b_r180",
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_c_r180",
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_d_r180",
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_e_r180"
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_f_r180"
+    }
+   ]
+  },
+  {
+   "when": {
+    "face": "down",
+    "s": "wrap"
+   },
+   "apply": {
+    "model": "printcraft:block/floor_cable/wrap_r180"
+   }
+  },
+  {
+   "when": {
+    "face": "down",
+    "bend": "s"
+   },
+   "apply": {
+    "model": "printcraft:block/floor_cable/riser_r180"
+   }
+  },
+  {
+   "when": {
+    "face": "down",
+    "w": "side|wrap"
+   },
+   "apply": [
+    {
+     "model": "printcraft:block/floor_cable/arm_plain_r270",
+     "weight": 3
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_a_r270",
+     "weight": 3
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_b_r270",
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_c_r270",
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_d_r270",
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_e_r270"
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_f_r270"
+    }
+   ]
+  },
+  {
+   "when": {
+    "face": "down",
+    "w": "wrap"
+   },
+   "apply": {
+    "model": "printcraft:block/floor_cable/wrap_r270"
+   }
+  },
+  {
+   "when": {
+    "face": "down",
+    "bend": "w"
+   },
+   "apply": {
+    "model": "printcraft:block/floor_cable/riser_r270"
+   }
+  },
+  {
+   "when": {
+    "OR": [
+     {
+      "face": "down",
+      "n": "side|wrap"
+     },
+     {
+      "face": "down",
+      "e": "side|wrap"
+     },
+     {
+      "face": "down",
+      "s": "side|wrap"
+     },
+     {
+      "face": "down",
+      "w": "side|wrap"
+     },
+     {
+      "face": "down",
+      "bend": "n|e|s|w|stem"
+     }
+    ]
+   },
+   "apply": {
+    "model": "printcraft:block/floor_cable/hub_r0"
+   }
+  },
+  {
+   "when": {
+    "OR": [
+     {
+      "face": "down",
+      "n": "side|wrap",
+      "e": "none",
+      "s": "none",
+      "w": "none"
+     },
+     {
+      "face": "down",
+      "n": "none",
+      "e": "side|wrap",
+      "s": "none",
+      "w": "none"
+     },
+     {
+      "face": "down",
+      "n": "none",
+      "e": "none",
+      "s": "side|wrap",
+      "w": "none"
+     },
+     {
+      "face": "down",
+      "n": "side|wrap",
+      "e": "side|wrap",
+      "s": "side|wrap",
+      "w": "none"
+     },
+     {
+      "face": "down",
+      "n": "none",
+      "e": "none",
+      "s": "none",
+      "w": "side|wrap"
+     },
+     {
+      "face": "down",
+      "n": "side|wrap",
+      "e": "side|wrap",
+      "s": "none",
+      "w": "side|wrap"
+     },
+     {
+      "face": "down",
+      "n": "side|wrap",
+      "e": "none",
+      "s": "side|wrap",
+      "w": "side|wrap"
+     },
+     {
+      "face": "down",
+      "n": "none",
+      "e": "side|wrap",
+      "s": "side|wrap",
+      "w": "side|wrap"
+     },
+     {
+      "face": "down",
+      "n": "side|wrap",
+      "e": "side|wrap",
+      "s": "side|wrap",
+      "w": "side|wrap"
+     }
+    ]
+   },
+   "apply": [
+    {
+     "model": "printcraft:block/floor_cable/knot_r0"
+    },
+    {
+     "model": "printcraft:block/floor_cable/knot_r90"
+    },
+    {
+     "model": "printcraft:block/floor_cable/knot_r180"
+    },
+    {
+     "model": "printcraft:block/floor_cable/knot_r270"
+    }
+   ]
+  },
+  {
+   "when": {
+    "face": "down",
+    "bend": "none",
+    "n": "none",
+    "e": "none",
+    "s": "none",
+    "w": "none"
+   },
+   "apply": [
+    {
+     "model": "printcraft:block/floor_cable/coil_r0"
+    },
+    {
+     "model": "printcraft:block/floor_cable/coil_r90"
+    },
+    {
+     "model": "printcraft:block/floor_cable/coil_r180"
+    },
+    {
+     "model": "printcraft:block/floor_cable/coil_r270"
+    }
+   ]
+  },
+  {
+   "when": {
+    "face": "down",
+    "bend": "stem"
+   },
+   "apply": {
+    "model": "printcraft:block/floor_cable/stem_r0"
+   }
+  },
+  {
+   "when": {
+    "face": "up",
+    "n": "side|wrap"
+   },
+   "apply": [
+    {
+     "model": "printcraft:block/floor_cable/arm_plain_r0",
+     "x": 180,
+     "weight": 3
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_a_r0",
+     "x": 180,
+     "weight": 3
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_b_r0",
+     "x": 180,
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_c_r0",
+     "x": 180,
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_d_r0",
+     "x": 180,
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_e_r0",
+     "x": 180
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_f_r0",
+     "x": 180
+    }
+   ]
+  },
+  {
+   "when": {
+    "face": "up",
+    "n": "wrap"
+   },
+   "apply": {
+    "model": "printcraft:block/floor_cable/wrap_r0",
+    "x": 180
+   }
+  },
+  {
+   "when": {
+    "face": "up",
+    "bend": "n"
+   },
+   "apply": {
+    "model": "printcraft:block/floor_cable/riser_r0",
+    "x": 180
+   }
+  },
+  {
+   "when": {
+    "face": "up",
+    "e": "side|wrap"
+   },
+   "apply": [
+    {
+     "model": "printcraft:block/floor_cable/arm_plain_r90",
+     "x": 180,
+     "weight": 3
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_a_r90",
+     "x": 180,
+     "weight": 3
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_b_r90",
+     "x": 180,
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_c_r90",
+     "x": 180,
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_d_r90",
+     "x": 180,
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_e_r90",
+     "x": 180
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_f_r90",
+     "x": 180
+    }
+   ]
+  },
+  {
+   "when": {
+    "face": "up",
+    "e": "wrap"
+   },
+   "apply": {
+    "model": "printcraft:block/floor_cable/wrap_r90",
+    "x": 180
+   }
+  },
+  {
+   "when": {
+    "face": "up",
+    "bend": "e"
+   },
+   "apply": {
+    "model": "printcraft:block/floor_cable/riser_r90",
+    "x": 180
+   }
+  },
+  {
+   "when": {
+    "face": "up",
+    "s": "side|wrap"
+   },
+   "apply": [
+    {
+     "model": "printcraft:block/floor_cable/arm_plain_r180",
+     "x": 180,
+     "weight": 3
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_a_r180",
+     "x": 180,
+     "weight": 3
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_b_r180",
+     "x": 180,
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_c_r180",
+     "x": 180,
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_d_r180",
+     "x": 180,
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_e_r180",
+     "x": 180
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_f_r180",
+     "x": 180
+    }
+   ]
+  },
+  {
+   "when": {
+    "face": "up",
+    "s": "wrap"
+   },
+   "apply": {
+    "model": "printcraft:block/floor_cable/wrap_r180",
+    "x": 180
+   }
+  },
+  {
+   "when": {
+    "face": "up",
+    "bend": "s"
+   },
+   "apply": {
+    "model": "printcraft:block/floor_cable/riser_r180",
+    "x": 180
+   }
+  },
+  {
+   "when": {
+    "face": "up",
+    "w": "side|wrap"
+   },
+   "apply": [
+    {
+     "model": "printcraft:block/floor_cable/arm_plain_r270",
+     "x": 180,
+     "weight": 3
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_a_r270",
+     "x": 180,
+     "weight": 3
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_b_r270",
+     "x": 180,
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_c_r270",
+     "x": 180,
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_d_r270",
+     "x": 180,
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_e_r270",
+     "x": 180
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_f_r270",
+     "x": 180
+    }
+   ]
+  },
+  {
+   "when": {
+    "face": "up",
+    "w": "wrap"
+   },
+   "apply": {
+    "model": "printcraft:block/floor_cable/wrap_r270",
+    "x": 180
+   }
+  },
+  {
+   "when": {
+    "face": "up",
+    "bend": "w"
+   },
+   "apply": {
+    "model": "printcraft:block/floor_cable/riser_r270",
+    "x": 180
+   }
+  },
+  {
+   "when": {
+    "OR": [
+     {
+      "face": "up",
+      "n": "side|wrap"
+     },
+     {
+      "face": "up",
+      "e": "side|wrap"
+     },
+     {
+      "face": "up",
+      "s": "side|wrap"
+     },
+     {
+      "face": "up",
+      "w": "side|wrap"
+     },
+     {
+      "face": "up",
+      "bend": "n|e|s|w|stem"
+     }
+    ]
+   },
+   "apply": {
+    "model": "printcraft:block/floor_cable/hub_r0",
+    "x": 180
+   }
+  },
+  {
+   "when": {
+    "OR": [
+     {
+      "face": "up",
+      "n": "side|wrap",
+      "e": "none",
+      "s": "none",
+      "w": "none"
+     },
+     {
+      "face": "up",
+      "n": "none",
+      "e": "side|wrap",
+      "s": "none",
+      "w": "none"
+     },
+     {
+      "face": "up",
+      "n": "none",
+      "e": "none",
+      "s": "side|wrap",
+      "w": "none"
+     },
+     {
+      "face": "up",
+      "n": "side|wrap",
+      "e": "side|wrap",
+      "s": "side|wrap",
+      "w": "none"
+     },
+     {
+      "face": "up",
+      "n": "none",
+      "e": "none",
+      "s": "none",
+      "w": "side|wrap"
+     },
+     {
+      "face": "up",
+      "n": "side|wrap",
+      "e": "side|wrap",
+      "s": "none",
+      "w": "side|wrap"
+     },
+     {
+      "face": "up",
+      "n": "side|wrap",
+      "e": "none",
+      "s": "side|wrap",
+      "w": "side|wrap"
+     },
+     {
+      "face": "up",
+      "n": "none",
+      "e": "side|wrap",
+      "s": "side|wrap",
+      "w": "side|wrap"
+     },
+     {
+      "face": "up",
+      "n": "side|wrap",
+      "e": "side|wrap",
+      "s": "side|wrap",
+      "w": "side|wrap"
+     }
+    ]
+   },
+   "apply": [
+    {
+     "model": "printcraft:block/floor_cable/knot_r0",
+     "x": 180
+    },
+    {
+     "model": "printcraft:block/floor_cable/knot_r90",
+     "x": 180
+    },
+    {
+     "model": "printcraft:block/floor_cable/knot_r180",
+     "x": 180
+    },
+    {
+     "model": "printcraft:block/floor_cable/knot_r270",
+     "x": 180
+    }
+   ]
+  },
+  {
+   "when": {
+    "face": "up",
+    "bend": "none",
+    "n": "none",
+    "e": "none",
+    "s": "none",
+    "w": "none"
+   },
+   "apply": [
+    {
+     "model": "printcraft:block/floor_cable/coil_r0",
+     "x": 180
+    },
+    {
+     "model": "printcraft:block/floor_cable/coil_r90",
+     "x": 180
+    },
+    {
+     "model": "printcraft:block/floor_cable/coil_r180",
+     "x": 180
+    },
+    {
+     "model": "printcraft:block/floor_cable/coil_r270",
+     "x": 180
+    }
+   ]
+  },
+  {
+   "when": {
+    "face": "up",
+    "bend": "stem"
+   },
+   "apply": {
+    "model": "printcraft:block/floor_cable/stem_r0",
+    "x": 180
+   }
+  },
+  {
+   "when": {
+    "face": "north",
+    "n": "side|wrap"
+   },
+   "apply": [
+    {
+     "model": "printcraft:block/floor_cable/arm_plain_r0",
+     "x": 270,
+     "weight": 3
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_a_r0",
+     "x": 270,
+     "weight": 3
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_b_r0",
+     "x": 270,
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_c_r0",
+     "x": 270,
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_d_r0",
+     "x": 270,
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_e_r0",
+     "x": 270
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_f_r0",
+     "x": 270
+    }
+   ]
+  },
+  {
+   "when": {
+    "face": "north",
+    "n": "wrap"
+   },
+   "apply": {
+    "model": "printcraft:block/floor_cable/wrap_r0",
+    "x": 270
+   }
+  },
+  {
+   "when": {
+    "face": "north",
+    "bend": "n"
+   },
+   "apply": {
+    "model": "printcraft:block/floor_cable/riser_r0",
+    "x": 270
+   }
+  },
+  {
+   "when": {
+    "face": "north",
+    "e": "side|wrap"
+   },
+   "apply": [
+    {
+     "model": "printcraft:block/floor_cable/arm_plain_r90",
+     "x": 270,
+     "weight": 3
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_a_r90",
+     "x": 270,
+     "weight": 3
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_b_r90",
+     "x": 270,
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_c_r90",
+     "x": 270,
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_d_r90",
+     "x": 270,
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_e_r90",
+     "x": 270
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_f_r90",
+     "x": 270
+    }
+   ]
+  },
+  {
+   "when": {
+    "face": "north",
+    "e": "wrap"
+   },
+   "apply": {
+    "model": "printcraft:block/floor_cable/wrap_r90",
+    "x": 270
+   }
+  },
+  {
+   "when": {
+    "face": "north",
+    "bend": "e"
+   },
+   "apply": {
+    "model": "printcraft:block/floor_cable/riser_r90",
+    "x": 270
+   }
+  },
+  {
+   "when": {
+    "face": "north",
+    "s": "side|wrap"
+   },
+   "apply": [
+    {
+     "model": "printcraft:block/floor_cable/arm_plain_r180",
+     "x": 270,
+     "weight": 3
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_a_r180",
+     "x": 270,
+     "weight": 3
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_b_r180",
+     "x": 270,
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_c_r180",
+     "x": 270,
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_d_r180",
+     "x": 270,
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_e_r180",
+     "x": 270
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_f_r180",
+     "x": 270
+    }
+   ]
+  },
+  {
+   "when": {
+    "face": "north",
+    "s": "wrap"
+   },
+   "apply": {
+    "model": "printcraft:block/floor_cable/wrap_r180",
+    "x": 270
+   }
+  },
+  {
+   "when": {
+    "face": "north",
+    "bend": "s"
+   },
+   "apply": {
+    "model": "printcraft:block/floor_cable/riser_r180",
+    "x": 270
+   }
+  },
+  {
+   "when": {
+    "face": "north",
+    "w": "side|wrap"
+   },
+   "apply": [
+    {
+     "model": "printcraft:block/floor_cable/arm_plain_r270",
+     "x": 270,
+     "weight": 3
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_a_r270",
+     "x": 270,
+     "weight": 3
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_b_r270",
+     "x": 270,
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_c_r270",
+     "x": 270,
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_d_r270",
+     "x": 270,
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_e_r270",
+     "x": 270
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_f_r270",
+     "x": 270
+    }
+   ]
+  },
+  {
+   "when": {
+    "face": "north",
+    "w": "wrap"
+   },
+   "apply": {
+    "model": "printcraft:block/floor_cable/wrap_r270",
+    "x": 270
+   }
+  },
+  {
+   "when": {
+    "face": "north",
+    "bend": "w"
+   },
+   "apply": {
+    "model": "printcraft:block/floor_cable/riser_r270",
+    "x": 270
+   }
+  },
+  {
+   "when": {
+    "OR": [
+     {
+      "face": "north",
+      "n": "side|wrap"
+     },
+     {
+      "face": "north",
+      "e": "side|wrap"
+     },
+     {
+      "face": "north",
+      "s": "side|wrap"
+     },
+     {
+      "face": "north",
+      "w": "side|wrap"
+     },
+     {
+      "face": "north",
+      "bend": "n|e|s|w|stem"
+     }
+    ]
+   },
+   "apply": {
+    "model": "printcraft:block/floor_cable/hub_r0",
+    "x": 270
+   }
+  },
+  {
+   "when": {
+    "OR": [
+     {
+      "face": "north",
+      "n": "side|wrap",
+      "e": "none",
+      "s": "none",
+      "w": "none"
+     },
+     {
+      "face": "north",
+      "n": "none",
+      "e": "side|wrap",
+      "s": "none",
+      "w": "none"
+     },
+     {
+      "face": "north",
+      "n": "none",
+      "e": "none",
+      "s": "side|wrap",
+      "w": "none"
+     },
+     {
+      "face": "north",
+      "n": "side|wrap",
+      "e": "side|wrap",
+      "s": "side|wrap",
+      "w": "none"
+     },
+     {
+      "face": "north",
+      "n": "none",
+      "e": "none",
+      "s": "none",
+      "w": "side|wrap"
+     },
+     {
+      "face": "north",
+      "n": "side|wrap",
+      "e": "side|wrap",
+      "s": "none",
+      "w": "side|wrap"
+     },
+     {
+      "face": "north",
+      "n": "side|wrap",
+      "e": "none",
+      "s": "side|wrap",
+      "w": "side|wrap"
+     },
+     {
+      "face": "north",
+      "n": "none",
+      "e": "side|wrap",
+      "s": "side|wrap",
+      "w": "side|wrap"
+     },
+     {
+      "face": "north",
+      "n": "side|wrap",
+      "e": "side|wrap",
+      "s": "side|wrap",
+      "w": "side|wrap"
+     }
+    ]
+   },
+   "apply": [
+    {
+     "model": "printcraft:block/floor_cable/knot_r0",
+     "x": 270
+    },
+    {
+     "model": "printcraft:block/floor_cable/knot_r90",
+     "x": 270
+    },
+    {
+     "model": "printcraft:block/floor_cable/knot_r180",
+     "x": 270
+    },
+    {
+     "model": "printcraft:block/floor_cable/knot_r270",
+     "x": 270
+    }
+   ]
+  },
+  {
+   "when": {
+    "face": "north",
+    "bend": "none",
+    "n": "none",
+    "e": "none",
+    "s": "none",
+    "w": "none"
+   },
+   "apply": [
+    {
+     "model": "printcraft:block/floor_cable/coil_r0",
+     "x": 270
+    },
+    {
+     "model": "printcraft:block/floor_cable/coil_r90",
+     "x": 270
+    },
+    {
+     "model": "printcraft:block/floor_cable/coil_r180",
+     "x": 270
+    },
+    {
+     "model": "printcraft:block/floor_cable/coil_r270",
+     "x": 270
+    }
+   ]
+  },
+  {
+   "when": {
+    "face": "north",
+    "bend": "stem"
+   },
+   "apply": {
+    "model": "printcraft:block/floor_cable/stem_r0",
+    "x": 270
+   }
+  },
+  {
+   "when": {
+    "face": "east",
+    "n": "side|wrap"
+   },
+   "apply": [
+    {
+     "model": "printcraft:block/floor_cable/arm_plain_r0",
+     "x": 270,
+     "y": 90,
+     "weight": 3
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_a_r0",
+     "x": 270,
+     "y": 90,
+     "weight": 3
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_b_r0",
+     "x": 270,
+     "y": 90,
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_c_r0",
+     "x": 270,
+     "y": 90,
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_d_r0",
+     "x": 270,
+     "y": 90,
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_e_r0",
+     "x": 270,
+     "y": 90
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_f_r0",
+     "x": 270,
+     "y": 90
+    }
+   ]
+  },
+  {
+   "when": {
+    "face": "east",
+    "n": "wrap"
+   },
+   "apply": {
+    "model": "printcraft:block/floor_cable/wrap_r0",
+    "x": 270,
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "face": "east",
+    "bend": "n"
+   },
+   "apply": {
+    "model": "printcraft:block/floor_cable/riser_r0",
+    "x": 270,
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "face": "east",
+    "e": "side|wrap"
+   },
+   "apply": [
+    {
+     "model": "printcraft:block/floor_cable/arm_plain_r90",
+     "x": 270,
+     "y": 90,
+     "weight": 3
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_a_r90",
+     "x": 270,
+     "y": 90,
+     "weight": 3
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_b_r90",
+     "x": 270,
+     "y": 90,
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_c_r90",
+     "x": 270,
+     "y": 90,
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_d_r90",
+     "x": 270,
+     "y": 90,
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_e_r90",
+     "x": 270,
+     "y": 90
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_f_r90",
+     "x": 270,
+     "y": 90
+    }
+   ]
+  },
+  {
+   "when": {
+    "face": "east",
+    "e": "wrap"
+   },
+   "apply": {
+    "model": "printcraft:block/floor_cable/wrap_r90",
+    "x": 270,
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "face": "east",
+    "bend": "e"
+   },
+   "apply": {
+    "model": "printcraft:block/floor_cable/riser_r90",
+    "x": 270,
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "face": "east",
+    "s": "side|wrap"
+   },
+   "apply": [
+    {
+     "model": "printcraft:block/floor_cable/arm_plain_r180",
+     "x": 270,
+     "y": 90,
+     "weight": 3
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_a_r180",
+     "x": 270,
+     "y": 90,
+     "weight": 3
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_b_r180",
+     "x": 270,
+     "y": 90,
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_c_r180",
+     "x": 270,
+     "y": 90,
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_d_r180",
+     "x": 270,
+     "y": 90,
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_e_r180",
+     "x": 270,
+     "y": 90
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_f_r180",
+     "x": 270,
+     "y": 90
+    }
+   ]
+  },
+  {
+   "when": {
+    "face": "east",
+    "s": "wrap"
+   },
+   "apply": {
+    "model": "printcraft:block/floor_cable/wrap_r180",
+    "x": 270,
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "face": "east",
+    "bend": "s"
+   },
+   "apply": {
+    "model": "printcraft:block/floor_cable/riser_r180",
+    "x": 270,
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "face": "east",
+    "w": "side|wrap"
+   },
+   "apply": [
+    {
+     "model": "printcraft:block/floor_cable/arm_plain_r270",
+     "x": 270,
+     "y": 90,
+     "weight": 3
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_a_r270",
+     "x": 270,
+     "y": 90,
+     "weight": 3
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_b_r270",
+     "x": 270,
+     "y": 90,
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_c_r270",
+     "x": 270,
+     "y": 90,
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_d_r270",
+     "x": 270,
+     "y": 90,
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_e_r270",
+     "x": 270,
+     "y": 90
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_f_r270",
+     "x": 270,
+     "y": 90
+    }
+   ]
+  },
+  {
+   "when": {
+    "face": "east",
+    "w": "wrap"
+   },
+   "apply": {
+    "model": "printcraft:block/floor_cable/wrap_r270",
+    "x": 270,
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "face": "east",
+    "bend": "w"
+   },
+   "apply": {
+    "model": "printcraft:block/floor_cable/riser_r270",
+    "x": 270,
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "OR": [
+     {
+      "face": "east",
+      "n": "side|wrap"
+     },
+     {
+      "face": "east",
+      "e": "side|wrap"
+     },
+     {
+      "face": "east",
+      "s": "side|wrap"
+     },
+     {
+      "face": "east",
+      "w": "side|wrap"
+     },
+     {
+      "face": "east",
+      "bend": "n|e|s|w|stem"
+     }
+    ]
+   },
+   "apply": {
+    "model": "printcraft:block/floor_cable/hub_r0",
+    "x": 270,
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "OR": [
+     {
+      "face": "east",
+      "n": "side|wrap",
+      "e": "none",
+      "s": "none",
+      "w": "none"
+     },
+     {
+      "face": "east",
+      "n": "none",
+      "e": "side|wrap",
+      "s": "none",
+      "w": "none"
+     },
+     {
+      "face": "east",
+      "n": "none",
+      "e": "none",
+      "s": "side|wrap",
+      "w": "none"
+     },
+     {
+      "face": "east",
+      "n": "side|wrap",
+      "e": "side|wrap",
+      "s": "side|wrap",
+      "w": "none"
+     },
+     {
+      "face": "east",
+      "n": "none",
+      "e": "none",
+      "s": "none",
+      "w": "side|wrap"
+     },
+     {
+      "face": "east",
+      "n": "side|wrap",
+      "e": "side|wrap",
+      "s": "none",
+      "w": "side|wrap"
+     },
+     {
+      "face": "east",
+      "n": "side|wrap",
+      "e": "none",
+      "s": "side|wrap",
+      "w": "side|wrap"
+     },
+     {
+      "face": "east",
+      "n": "none",
+      "e": "side|wrap",
+      "s": "side|wrap",
+      "w": "side|wrap"
+     },
+     {
+      "face": "east",
+      "n": "side|wrap",
+      "e": "side|wrap",
+      "s": "side|wrap",
+      "w": "side|wrap"
+     }
+    ]
+   },
+   "apply": [
+    {
+     "model": "printcraft:block/floor_cable/knot_r0",
+     "x": 270,
+     "y": 90
+    },
+    {
+     "model": "printcraft:block/floor_cable/knot_r90",
+     "x": 270,
+     "y": 90
+    },
+    {
+     "model": "printcraft:block/floor_cable/knot_r180",
+     "x": 270,
+     "y": 90
+    },
+    {
+     "model": "printcraft:block/floor_cable/knot_r270",
+     "x": 270,
+     "y": 90
+    }
+   ]
+  },
+  {
+   "when": {
+    "face": "east",
+    "bend": "none",
+    "n": "none",
+    "e": "none",
+    "s": "none",
+    "w": "none"
+   },
+   "apply": [
+    {
+     "model": "printcraft:block/floor_cable/coil_r0",
+     "x": 270,
+     "y": 90
+    },
+    {
+     "model": "printcraft:block/floor_cable/coil_r90",
+     "x": 270,
+     "y": 90
+    },
+    {
+     "model": "printcraft:block/floor_cable/coil_r180",
+     "x": 270,
+     "y": 90
+    },
+    {
+     "model": "printcraft:block/floor_cable/coil_r270",
+     "x": 270,
+     "y": 90
+    }
+   ]
+  },
+  {
+   "when": {
+    "face": "east",
+    "bend": "stem"
+   },
+   "apply": {
+    "model": "printcraft:block/floor_cable/stem_r0",
+    "x": 270,
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "face": "south",
+    "n": "side|wrap"
+   },
+   "apply": [
+    {
+     "model": "printcraft:block/floor_cable/arm_plain_r0",
+     "x": 270,
+     "y": 180,
+     "weight": 3
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_a_r0",
+     "x": 270,
+     "y": 180,
+     "weight": 3
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_b_r0",
+     "x": 270,
+     "y": 180,
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_c_r0",
+     "x": 270,
+     "y": 180,
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_d_r0",
+     "x": 270,
+     "y": 180,
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_e_r0",
+     "x": 270,
+     "y": 180
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_f_r0",
+     "x": 270,
+     "y": 180
+    }
+   ]
+  },
+  {
+   "when": {
+    "face": "south",
+    "n": "wrap"
+   },
+   "apply": {
+    "model": "printcraft:block/floor_cable/wrap_r0",
+    "x": 270,
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "face": "south",
+    "bend": "n"
+   },
+   "apply": {
+    "model": "printcraft:block/floor_cable/riser_r0",
+    "x": 270,
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "face": "south",
+    "e": "side|wrap"
+   },
+   "apply": [
+    {
+     "model": "printcraft:block/floor_cable/arm_plain_r90",
+     "x": 270,
+     "y": 180,
+     "weight": 3
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_a_r90",
+     "x": 270,
+     "y": 180,
+     "weight": 3
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_b_r90",
+     "x": 270,
+     "y": 180,
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_c_r90",
+     "x": 270,
+     "y": 180,
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_d_r90",
+     "x": 270,
+     "y": 180,
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_e_r90",
+     "x": 270,
+     "y": 180
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_f_r90",
+     "x": 270,
+     "y": 180
+    }
+   ]
+  },
+  {
+   "when": {
+    "face": "south",
+    "e": "wrap"
+   },
+   "apply": {
+    "model": "printcraft:block/floor_cable/wrap_r90",
+    "x": 270,
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "face": "south",
+    "bend": "e"
+   },
+   "apply": {
+    "model": "printcraft:block/floor_cable/riser_r90",
+    "x": 270,
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "face": "south",
+    "s": "side|wrap"
+   },
+   "apply": [
+    {
+     "model": "printcraft:block/floor_cable/arm_plain_r180",
+     "x": 270,
+     "y": 180,
+     "weight": 3
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_a_r180",
+     "x": 270,
+     "y": 180,
+     "weight": 3
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_b_r180",
+     "x": 270,
+     "y": 180,
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_c_r180",
+     "x": 270,
+     "y": 180,
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_d_r180",
+     "x": 270,
+     "y": 180,
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_e_r180",
+     "x": 270,
+     "y": 180
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_f_r180",
+     "x": 270,
+     "y": 180
+    }
+   ]
+  },
+  {
+   "when": {
+    "face": "south",
+    "s": "wrap"
+   },
+   "apply": {
+    "model": "printcraft:block/floor_cable/wrap_r180",
+    "x": 270,
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "face": "south",
+    "bend": "s"
+   },
+   "apply": {
+    "model": "printcraft:block/floor_cable/riser_r180",
+    "x": 270,
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "face": "south",
+    "w": "side|wrap"
+   },
+   "apply": [
+    {
+     "model": "printcraft:block/floor_cable/arm_plain_r270",
+     "x": 270,
+     "y": 180,
+     "weight": 3
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_a_r270",
+     "x": 270,
+     "y": 180,
+     "weight": 3
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_b_r270",
+     "x": 270,
+     "y": 180,
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_c_r270",
+     "x": 270,
+     "y": 180,
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_d_r270",
+     "x": 270,
+     "y": 180,
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_e_r270",
+     "x": 270,
+     "y": 180
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_f_r270",
+     "x": 270,
+     "y": 180
+    }
+   ]
+  },
+  {
+   "when": {
+    "face": "south",
+    "w": "wrap"
+   },
+   "apply": {
+    "model": "printcraft:block/floor_cable/wrap_r270",
+    "x": 270,
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "face": "south",
+    "bend": "w"
+   },
+   "apply": {
+    "model": "printcraft:block/floor_cable/riser_r270",
+    "x": 270,
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "OR": [
+     {
+      "face": "south",
+      "n": "side|wrap"
+     },
+     {
+      "face": "south",
+      "e": "side|wrap"
+     },
+     {
+      "face": "south",
+      "s": "side|wrap"
+     },
+     {
+      "face": "south",
+      "w": "side|wrap"
+     },
+     {
+      "face": "south",
+      "bend": "n|e|s|w|stem"
+     }
+    ]
+   },
+   "apply": {
+    "model": "printcraft:block/floor_cable/hub_r0",
+    "x": 270,
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "OR": [
+     {
+      "face": "south",
+      "n": "side|wrap",
+      "e": "none",
+      "s": "none",
+      "w": "none"
+     },
+     {
+      "face": "south",
+      "n": "none",
+      "e": "side|wrap",
+      "s": "none",
+      "w": "none"
+     },
+     {
+      "face": "south",
+      "n": "none",
+      "e": "none",
+      "s": "side|wrap",
+      "w": "none"
+     },
+     {
+      "face": "south",
+      "n": "side|wrap",
+      "e": "side|wrap",
+      "s": "side|wrap",
+      "w": "none"
+     },
+     {
+      "face": "south",
+      "n": "none",
+      "e": "none",
+      "s": "none",
+      "w": "side|wrap"
+     },
+     {
+      "face": "south",
+      "n": "side|wrap",
+      "e": "side|wrap",
+      "s": "none",
+      "w": "side|wrap"
+     },
+     {
+      "face": "south",
+      "n": "side|wrap",
+      "e": "none",
+      "s": "side|wrap",
+      "w": "side|wrap"
+     },
+     {
+      "face": "south",
+      "n": "none",
+      "e": "side|wrap",
+      "s": "side|wrap",
+      "w": "side|wrap"
+     },
+     {
+      "face": "south",
+      "n": "side|wrap",
+      "e": "side|wrap",
+      "s": "side|wrap",
+      "w": "side|wrap"
+     }
+    ]
+   },
+   "apply": [
+    {
+     "model": "printcraft:block/floor_cable/knot_r0",
+     "x": 270,
+     "y": 180
+    },
+    {
+     "model": "printcraft:block/floor_cable/knot_r90",
+     "x": 270,
+     "y": 180
+    },
+    {
+     "model": "printcraft:block/floor_cable/knot_r180",
+     "x": 270,
+     "y": 180
+    },
+    {
+     "model": "printcraft:block/floor_cable/knot_r270",
+     "x": 270,
+     "y": 180
+    }
+   ]
+  },
+  {
+   "when": {
+    "face": "south",
+    "bend": "none",
+    "n": "none",
+    "e": "none",
+    "s": "none",
+    "w": "none"
+   },
+   "apply": [
+    {
+     "model": "printcraft:block/floor_cable/coil_r0",
+     "x": 270,
+     "y": 180
+    },
+    {
+     "model": "printcraft:block/floor_cable/coil_r90",
+     "x": 270,
+     "y": 180
+    },
+    {
+     "model": "printcraft:block/floor_cable/coil_r180",
+     "x": 270,
+     "y": 180
+    },
+    {
+     "model": "printcraft:block/floor_cable/coil_r270",
+     "x": 270,
+     "y": 180
+    }
+   ]
+  },
+  {
+   "when": {
+    "face": "south",
+    "bend": "stem"
+   },
+   "apply": {
+    "model": "printcraft:block/floor_cable/stem_r0",
+    "x": 270,
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "face": "west",
+    "n": "side|wrap"
+   },
+   "apply": [
+    {
+     "model": "printcraft:block/floor_cable/arm_plain_r0",
+     "x": 270,
+     "y": 270,
+     "weight": 3
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_a_r0",
+     "x": 270,
+     "y": 270,
+     "weight": 3
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_b_r0",
+     "x": 270,
+     "y": 270,
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_c_r0",
+     "x": 270,
+     "y": 270,
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_d_r0",
+     "x": 270,
+     "y": 270,
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_e_r0",
+     "x": 270,
+     "y": 270
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_f_r0",
+     "x": 270,
+     "y": 270
+    }
+   ]
+  },
+  {
+   "when": {
+    "face": "west",
+    "n": "wrap"
+   },
+   "apply": {
+    "model": "printcraft:block/floor_cable/wrap_r0",
+    "x": 270,
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "face": "west",
+    "bend": "n"
+   },
+   "apply": {
+    "model": "printcraft:block/floor_cable/riser_r0",
+    "x": 270,
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "face": "west",
+    "e": "side|wrap"
+   },
+   "apply": [
+    {
+     "model": "printcraft:block/floor_cable/arm_plain_r90",
+     "x": 270,
+     "y": 270,
+     "weight": 3
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_a_r90",
+     "x": 270,
+     "y": 270,
+     "weight": 3
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_b_r90",
+     "x": 270,
+     "y": 270,
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_c_r90",
+     "x": 270,
+     "y": 270,
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_d_r90",
+     "x": 270,
+     "y": 270,
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_e_r90",
+     "x": 270,
+     "y": 270
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_f_r90",
+     "x": 270,
+     "y": 270
+    }
+   ]
+  },
+  {
+   "when": {
+    "face": "west",
+    "e": "wrap"
+   },
+   "apply": {
+    "model": "printcraft:block/floor_cable/wrap_r90",
+    "x": 270,
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "face": "west",
+    "bend": "e"
+   },
+   "apply": {
+    "model": "printcraft:block/floor_cable/riser_r90",
+    "x": 270,
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "face": "west",
+    "s": "side|wrap"
+   },
+   "apply": [
+    {
+     "model": "printcraft:block/floor_cable/arm_plain_r180",
+     "x": 270,
+     "y": 270,
+     "weight": 3
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_a_r180",
+     "x": 270,
+     "y": 270,
+     "weight": 3
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_b_r180",
+     "x": 270,
+     "y": 270,
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_c_r180",
+     "x": 270,
+     "y": 270,
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_d_r180",
+     "x": 270,
+     "y": 270,
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_e_r180",
+     "x": 270,
+     "y": 270
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_f_r180",
+     "x": 270,
+     "y": 270
+    }
+   ]
+  },
+  {
+   "when": {
+    "face": "west",
+    "s": "wrap"
+   },
+   "apply": {
+    "model": "printcraft:block/floor_cable/wrap_r180",
+    "x": 270,
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "face": "west",
+    "bend": "s"
+   },
+   "apply": {
+    "model": "printcraft:block/floor_cable/riser_r180",
+    "x": 270,
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "face": "west",
+    "w": "side|wrap"
+   },
+   "apply": [
+    {
+     "model": "printcraft:block/floor_cable/arm_plain_r270",
+     "x": 270,
+     "y": 270,
+     "weight": 3
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_a_r270",
+     "x": 270,
+     "y": 270,
+     "weight": 3
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_b_r270",
+     "x": 270,
+     "y": 270,
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_c_r270",
+     "x": 270,
+     "y": 270,
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_d_r270",
+     "x": 270,
+     "y": 270,
+     "weight": 2
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_e_r270",
+     "x": 270,
+     "y": 270
+    },
+    {
+     "model": "printcraft:block/floor_cable/arm_f_r270",
+     "x": 270,
+     "y": 270
+    }
+   ]
+  },
+  {
+   "when": {
+    "face": "west",
+    "w": "wrap"
+   },
+   "apply": {
+    "model": "printcraft:block/floor_cable/wrap_r270",
+    "x": 270,
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "face": "west",
+    "bend": "w"
+   },
+   "apply": {
+    "model": "printcraft:block/floor_cable/riser_r270",
+    "x": 270,
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "OR": [
+     {
+      "face": "west",
+      "n": "side|wrap"
+     },
+     {
+      "face": "west",
+      "e": "side|wrap"
+     },
+     {
+      "face": "west",
+      "s": "side|wrap"
+     },
+     {
+      "face": "west",
+      "w": "side|wrap"
+     },
+     {
+      "face": "west",
+      "bend": "n|e|s|w|stem"
+     }
+    ]
+   },
+   "apply": {
+    "model": "printcraft:block/floor_cable/hub_r0",
+    "x": 270,
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "OR": [
+     {
+      "face": "west",
+      "n": "side|wrap",
+      "e": "none",
+      "s": "none",
+      "w": "none"
+     },
+     {
+      "face": "west",
+      "n": "none",
+      "e": "side|wrap",
+      "s": "none",
+      "w": "none"
+     },
+     {
+      "face": "west",
+      "n": "none",
+      "e": "none",
+      "s": "side|wrap",
+      "w": "none"
+     },
+     {
+      "face": "west",
+      "n": "side|wrap",
+      "e": "side|wrap",
+      "s": "side|wrap",
+      "w": "none"
+     },
+     {
+      "face": "west",
+      "n": "none",
+      "e": "none",
+      "s": "none",
+      "w": "side|wrap"
+     },
+     {
+      "face": "west",
+      "n": "side|wrap",
+      "e": "side|wrap",
+      "s": "none",
+      "w": "side|wrap"
+     },
+     {
+      "face": "west",
+      "n": "side|wrap",
+      "e": "none",
+      "s": "side|wrap",
+      "w": "side|wrap"
+     },
+     {
+      "face": "west",
+      "n": "none",
+      "e": "side|wrap",
+      "s": "side|wrap",
+      "w": "side|wrap"
+     },
+     {
+      "face": "west",
+      "n": "side|wrap",
+      "e": "side|wrap",
+      "s": "side|wrap",
+      "w": "side|wrap"
+     }
+    ]
+   },
+   "apply": [
+    {
+     "model": "printcraft:block/floor_cable/knot_r0",
+     "x": 270,
+     "y": 270
+    },
+    {
+     "model": "printcraft:block/floor_cable/knot_r90",
+     "x": 270,
+     "y": 270
+    },
+    {
+     "model": "printcraft:block/floor_cable/knot_r180",
+     "x": 270,
+     "y": 270
+    },
+    {
+     "model": "printcraft:block/floor_cable/knot_r270",
+     "x": 270,
+     "y": 270
+    }
+   ]
+  },
+  {
+   "when": {
+    "face": "west",
+    "bend": "none",
+    "n": "none",
+    "e": "none",
+    "s": "none",
+    "w": "none"
+   },
+   "apply": [
+    {
+     "model": "printcraft:block/floor_cable/coil_r0",
+     "x": 270,
+     "y": 270
+    },
+    {
+     "model": "printcraft:block/floor_cable/coil_r90",
+     "x": 270,
+     "y": 270
+    },
+    {
+     "model": "printcraft:block/floor_cable/coil_r180",
+     "x": 270,
+     "y": 270
+    },
+    {
+     "model": "printcraft:block/floor_cable/coil_r270",
+     "x": 270,
+     "y": 270
+    }
+   ]
+  },
+  {
+   "when": {
+    "face": "west",
+    "bend": "stem"
+   },
+   "apply": {
+    "model": "printcraft:block/floor_cable/stem_r0",
+    "x": 270,
+    "y": 270
+   }
+  }
+ ]
+}

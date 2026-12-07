@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "printcraft:block/grinder_front_on",
+    "side": "printcraft:block/machine_side",
+    "top": "printcraft:block/machine_top"
+  }
+}

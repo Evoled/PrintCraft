@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "printcraft:block/filament_dryer_quad_front_on",
+    "side": "printcraft:block/filament_dryer_side",
+    "top": "printcraft:block/filament_dryer_side"
+  }
+}

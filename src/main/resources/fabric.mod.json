@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "printcraft",
+  "version": "${version}",
+  "name": "PrintCraft",
+  "description": "Working 3D printers: load real G-code, feed filament, heat the nozzle and print voxel models. Multi-colour with the AMS or a tool changer, and CC:Tweaked floppy-disk printing.",
+  "authors": ["Evoled"],
+  "contact": {
+    "sources": "https://github.com/Evoled/PrintCraft"
+  },
+  "license": "MIT",
+  "icon": "assets/printcraft/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.evoled.printcraft.fabric.PrintCraftFabric"],
+    "client": ["com.evoled.printcraft.fabric.PrintCraftFabricClient"]
+  },
+  "accessWidener": "printcraft.accesswidener",
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "minecraft": "~${minecraft_version}",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "computercraft": "*",
+    "team_reborn_energy": "*"
+  }
+}

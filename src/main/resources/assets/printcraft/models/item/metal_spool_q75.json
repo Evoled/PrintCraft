@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "printcraft:item/spool_base",
+    "layer1": "printcraft:item/spool_filament_q75"
+  }
+}

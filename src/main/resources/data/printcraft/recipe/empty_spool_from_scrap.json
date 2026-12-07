@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "printcraft:plastic_scrap"
+    },
+    {
+      "item": "printcraft:plastic_scrap"
+    },
+    {
+      "item": "printcraft:plastic_scrap"
+    },
+    {
+      "item": "printcraft:plastic_scrap"
+    },
+    {
+      "item": "printcraft:plastic_scrap"
+    },
+    {
+      "item": "printcraft:plastic_scrap"
+    }
+  ],
+  "result": {
+    "id": "printcraft:empty_spool",
+    "count": 1
+  }
+}

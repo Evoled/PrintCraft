@@ -1,0 +1,19 @@
+printcraft shows a PrintCraft 3D printer's status and lets you control it.
+
+Pocket computers: dock one in a printer's monitor (the Delta XL's, or a Gantry Monitor on a Large-Format printer) to pair it. It gets a Printer Link and controls that printer from anywhere its chunk is loaded. You can also craft a pocket computer with a Printer Link.
+
+Computers: put one next to a printer.
+
+On a paired pocket computer it opens by itself when the pocket starts (make a file called .printcraft_noautorun to stop that).
+
+Click the buttons (advanced computers) or press S start/resume, P pause, C cancel (asks first), N post a note to the monitor's side screen, Q quit.
+
+From Lua: local link = peripheral.find("printcraft_link")
+  link.getStatus(), link.start(), link.pause(), link.cancel(), link.getPrinter(), link.isConnected()
+
+Gantry Monitor side screen: fit a wireless (or ender) modem to a Gantry Monitor and it listens on channel 7310. From any computer with a wireless modem:
+  local screen = require("printcraft.screen")
+  local old = term.redirect(screen.wrap())   -- draw on the side screen (20x8, full colour)
+  term.redirect(old)
+  screen.status()       screen.control("pause")       screen.reset()
+Pass a printer name to talk to one printer: screen.wrap("Greg").

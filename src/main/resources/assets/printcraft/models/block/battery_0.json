@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "printcraft:block/battery_side",
+    "north": "printcraft:block/battery_front_0",
+    "south": "printcraft:block/battery_front_0",
+    "east": "printcraft:block/battery_side",
+    "west": "printcraft:block/battery_side",
+    "up": "printcraft:block/battery_top",
+    "down": "printcraft:block/machine_top"
+  }
+}

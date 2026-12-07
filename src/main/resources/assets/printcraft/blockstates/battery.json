@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "charge=0": {
+      "model": "printcraft:block/battery_0"
+    },
+    "charge=1": {
+      "model": "printcraft:block/battery_1"
+    },
+    "charge=2": {
+      "model": "printcraft:block/battery_2"
+    },
+    "charge=3": {
+      "model": "printcraft:block/battery_3"
+    },
+    "charge=4": {
+      "model": "printcraft:block/battery_4"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "TPT",
+    "CHC",
+    "GRG"
+  ],
+  "key": {
+    "T": {
+      "tag": "c:ingots/copper"
+    },
+    "P": {
+      "item": "printcraft:prismatic_shard"
+    },
+    "C": {
+      "item": "minecraft:comparator"
+    },
+    "H": {
+      "item": "printcraft:hotend"
+    },
+    "G": {
+      "tag": "c:ingots/gold"
+    },
+    "R": {
+      "tag": "c:storage_blocks/redstone"
+    }
+  },
+  "result": {
+    "id": "printcraft:color_mixer",
+    "count": 1
+  }
+}

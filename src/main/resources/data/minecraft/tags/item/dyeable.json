@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "printcraft:pla_spool",
+    "printcraft:petg_spool",
+    "printcraft:abs_spool",
+    "printcraft:tpu_spool"
+  ]
+}

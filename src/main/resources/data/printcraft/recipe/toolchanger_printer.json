@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "HCH",
+    "HPH",
+    "HCH"
+  ],
+  "key": {
+    "H": {
+      "item": "minecraft:hopper"
+    },
+    "C": {
+      "item": "minecraft:comparator"
+    },
+    "P": {
+      "item": "printcraft:pro_printer"
+    }
+  },
+  "result": {
+    "id": "printcraft:toolchanger_printer_kit",
+    "count": 1
+  }
+}

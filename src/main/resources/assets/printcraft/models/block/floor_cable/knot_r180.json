@@ -1,0 +1,144 @@
+{
+ "textures": {
+  "t": "printcraft:block/floor_cable",
+  "particle": "printcraft:block/floor_cable"
+ },
+ "elements": [
+  {
+   "from": [
+    5.4,
+    0,
+    5.4
+   ],
+   "to": [
+    10.6,
+    3,
+    10.6
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      8,
+      5.2,
+      10
+     ],
+     "texture": "#t"
+    },
+    "south": {
+     "uv": [
+      0,
+      8,
+      5.2,
+      10
+     ],
+     "texture": "#t"
+    },
+    "east": {
+     "uv": [
+      0,
+      8,
+      5.2,
+      10
+     ],
+     "texture": "#t"
+    },
+    "west": {
+     "uv": [
+      0,
+      8,
+      5.2,
+      10
+     ],
+     "texture": "#t"
+    },
+    "up": {
+     "uv": [
+      0,
+      8,
+      5.2,
+      10
+     ],
+     "texture": "#t"
+    },
+    "down": {
+     "uv": [
+      0,
+      8,
+      5.2,
+      10
+     ],
+     "texture": "#t"
+    }
+   }
+  },
+  {
+   "from": [
+    5.05,
+    0.7,
+    5.05
+   ],
+   "to": [
+    10.95,
+    1.8,
+    10.95
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      6,
+      5.9,
+      8
+     ],
+     "texture": "#t"
+    },
+    "south": {
+     "uv": [
+      0,
+      6,
+      5.9,
+      8
+     ],
+     "texture": "#t"
+    },
+    "east": {
+     "uv": [
+      0,
+      6,
+      5.9,
+      8
+     ],
+     "texture": "#t"
+    },
+    "west": {
+     "uv": [
+      0,
+      6,
+      5.9,
+      8
+     ],
+     "texture": "#t"
+    },
+    "up": {
+     "uv": [
+      0,
+      6,
+      5.9,
+      8
+     ],
+     "texture": "#t"
+    },
+    "down": {
+     "uv": [
+      0,
+      6,
+      5.9,
+      8
+     ],
+     "texture": "#t"
+    }
+   }
+  }
+ ]
+}

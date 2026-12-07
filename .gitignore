@@ -1,0 +1,28 @@
+# Gradle / build output
+.gradle/
+build/
+out/
+bin/
+classes/
+
+# dev client (worlds, configs, logs, shader packs, crash reports)
+run/
+logs/
+
+# IDEs
+*.iml
+*.ipr
+*.iws
+.idea/
+.vscode/
+.project
+.classpath
+.settings/
+
+# OS / misc
+.DS_Store
+Thumbs.db
+*.zip
+
+# old stub folder from an earlier layout (now src/compatStubs)
+src/irisApiStub/

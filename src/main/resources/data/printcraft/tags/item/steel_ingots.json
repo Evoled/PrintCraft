@@ -1,0 +1,70 @@
+{
+  "replace": false,
+  "values": [
+    "printcraft:hardened_steel_ingot",
+    {
+      "id": "#c:ingots/steel",
+      "required": false
+    },
+    {
+      "id": "#c:steel_ingots",
+      "required": false
+    },
+    {
+      "id": "techreborn:steel_ingot",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:steel_ingot",
+      "required": false
+    },
+    {
+      "id": "indrev:steel_ingot",
+      "required": false
+    },
+    {
+      "id": "ad_astra:steel_ingot",
+      "required": false
+    },
+    {
+      "id": "mythicmetals:steel_ingot",
+      "required": false
+    },
+    {
+      "id": "oritech:steel_ingot",
+      "required": false
+    },
+    {
+      "id": "galacticraft:steel_ingot",
+      "required": false
+    },
+    {
+      "id": "tfmg:steel_ingot",
+      "required": false
+    },
+    {
+      "id": "gtceu:steel_ingot",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:ingot_steel",
+      "required": false
+    },
+    {
+      "id": "mekanism:ingot_steel",
+      "required": false
+    },
+    {
+      "id": "thermal:steel_ingot",
+      "required": false
+    },
+    {
+      "id": "createnuclear:steel_ingot",
+      "required": false
+    },
+    {
+      "id": "bigreactors:steel_ingot",
+      "required": false
+    }
+  ]
+}

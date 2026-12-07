@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "ingredient": {
+    "tag": "printcraft:steel_dusts"
+  },
+  "result": {
+    "id": "printcraft:hardened_steel_ingot",
+    "count": 1
+  },
+  "experience": 1.0,
+  "cookingtime": 400
+}

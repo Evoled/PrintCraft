@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "finish=0": {
+      "model": "printcraft:block/printed_block_0"
+    },
+    "finish=1": {
+      "model": "printcraft:block/printed_block_1"
+    },
+    "finish=2": {
+      "model": "printcraft:block/printed_block_2"
+    },
+    "finish=3": {
+      "model": "printcraft:block/printed_block_3"
+    },
+    "finish=4": {
+      "model": "printcraft:block/printed_block_4"
+    },
+    "finish=5": {
+      "model": "printcraft:block/printed_block_5"
+    },
+    "finish=6": {
+      "model": "printcraft:block/printed_block_6"
+    },
+    "finish=7": {
+      "model": "printcraft:block/printed_block_7"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "replace": false,
+  "values": [
+    "printcraft:basic_printer",
+    "printcraft:pro_printer",
+    "printcraft:industrial_printer",
+    "printcraft:toolchanger_printer",
+    "printcraft:large_printer",
+    "printcraft:delta_printer",
+    "printcraft:delta_xl_printer",
+    "printcraft:printer_frame",
+    "printcraft:ams",
+    "printcraft:printed_model",
+    "printcraft:solar_panel",
+    "printcraft:power_cable",
+    "printcraft:floor_cable",
+    "printcraft:filament_dryer",
+    "printcraft:slicer_workstation",
+    "printcraft:laptop",
+    "printcraft:scanner_3d",
+    "printcraft:gantry_foot",
+    "printcraft:area_scanner",
+    "printcraft:scan_marker",
+    "printcraft:gantry_monitor_block",
+    "printcraft:uv_lamp"
+  ]
+}

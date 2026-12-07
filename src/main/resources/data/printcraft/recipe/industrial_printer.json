@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "IBI",
+    "BPB",
+    "IDI"
+  ],
+  "key": {
+    "I": {
+      "tag": "c:storage_blocks/iron"
+    },
+    "B": {
+      "tag": "c:rods/blaze"
+    },
+    "P": {
+      "item": "printcraft:pro_printer"
+    },
+    "D": {
+      "tag": "c:storage_blocks/diamond"
+    }
+  },
+  "result": {
+    "id": "printcraft:industrial_printer_kit",
+    "count": 1
+  }
+}

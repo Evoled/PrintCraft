@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SES",
+    "SIS",
+    "SNS"
+  ],
+  "key": {
+    "S": {
+      "tag": "printcraft:steel_ingots"
+    },
+    "E": {
+      "item": "minecraft:ender_eye"
+    },
+    "I": {
+      "item": "printcraft:industrial_printer"
+    },
+    "N": {
+      "item": "printcraft:nozzle_0_1"
+    }
+  },
+  "result": {
+    "id": "printcraft:delta_printer_kit",
+    "count": 1
+  }
+}

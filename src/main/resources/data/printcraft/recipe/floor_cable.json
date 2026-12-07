@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    {
+      "item": "printcraft:power_cable"
+    },
+    {
+      "item": "printcraft:power_cable"
+    },
+    {
+      "item": "printcraft:power_cable"
+    },
+    {
+      "tag": "c:strings"
+    }
+  ],
+  "result": {
+    "id": "printcraft:floor_cable",
+    "count": 3
+  }
+}

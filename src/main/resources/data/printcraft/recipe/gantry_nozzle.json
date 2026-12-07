@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " B ",
+    "SNS",
+    " A "
+  ],
+  "key": {
+    "B": {
+      "item": "printcraft:printed_gantry_bracket"
+    },
+    "S": {
+      "item": "printcraft:hardened_steel_ingot"
+    },
+    "N": {
+      "item": "printcraft:nozzle_0_8"
+    },
+    "A": {
+      "item": "printcraft:reinforced_alloy"
+    }
+  },
+  "result": {
+    "id": "printcraft:gantry_nozzle",
+    "count": 1
+  }
+}

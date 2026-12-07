@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "S S",
+    "SBS"
+  ],
+  "key": {
+    "S": {
+      "tag": "printcraft:steel_ingots"
+    },
+    "B": {
+      "tag": "c:storage_blocks/iron"
+    }
+  },
+  "result": {
+    "id": "printcraft:gantry_foot",
+    "count": 4
+  }
+}

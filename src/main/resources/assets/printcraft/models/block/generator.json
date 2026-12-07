@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "printcraft:block/generator_top",
+    "front": "printcraft:block/generator_front",
+    "side": "printcraft:block/generator_side"
+  }
+}

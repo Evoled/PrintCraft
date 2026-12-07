@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "printcraft:empty_spool"
+    },
+    {
+      "tag": "c:crops/sugar_cane"
+    },
+    {
+      "tag": "c:crops/sugar_cane"
+    },
+    {
+      "tag": "c:crops/sugar_cane"
+    },
+    {
+      "item": "minecraft:bone_meal"
+    }
+  ],
+  "result": {
+    "id": "printcraft:pla_spool",
+    "count": 1
+  }
+}

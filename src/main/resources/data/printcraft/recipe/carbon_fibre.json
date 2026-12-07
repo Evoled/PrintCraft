@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "ingredient": {
+    "tag": "c:strings"
+  },
+  "result": {
+    "id": "printcraft:carbon_fibre",
+    "count": 1
+  },
+  "experience": 0.2,
+  "cookingtime": 200
+}

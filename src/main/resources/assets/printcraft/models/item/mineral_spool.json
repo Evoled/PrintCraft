@@ -1,0 +1,33 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "printcraft:item/spool_base",
+    "layer1": "printcraft:item/spool_filament"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "printcraft:fill": 0.0
+      },
+      "model": "printcraft:item/mineral_spool_q25"
+    },
+    {
+      "predicate": {
+        "printcraft:fill": 0.25
+      },
+      "model": "printcraft:item/mineral_spool_q50"
+    },
+    {
+      "predicate": {
+        "printcraft:fill": 0.5
+      },
+      "model": "printcraft:item/mineral_spool_q75"
+    },
+    {
+      "predicate": {
+        "printcraft:fill": 0.75
+      },
+      "model": "printcraft:item/mineral_spool_full"
+    }
+  ]
+}

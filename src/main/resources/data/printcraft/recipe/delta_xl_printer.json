@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SPS",
+    "BXB",
+    "SDS"
+  ],
+  "key": {
+    "S": {
+      "tag": "printcraft:steel_ingots"
+    },
+    "P": {
+      "item": "printcraft:prismatic_shard"
+    },
+    "B": {
+      "tag": "c:storage_blocks/iron"
+    },
+    "X": {
+      "item": "printcraft:delta_printer"
+    },
+    "D": {
+      "tag": "c:gems/diamond"
+    }
+  },
+  "result": {
+    "id": "printcraft:delta_xl_printer_kit",
+    "count": 1
+  }
+}

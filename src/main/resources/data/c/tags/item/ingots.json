@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "printcraft:hardened_steel_ingot",
+    "#c:ingots/rare_earth"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "printcraft:block/laptop"
+    },
+    "facing=east": {
+      "model": "printcraft:block/laptop",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "printcraft:block/laptop",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "printcraft:block/laptop",
+      "y": 270
+    }
+  }
+}

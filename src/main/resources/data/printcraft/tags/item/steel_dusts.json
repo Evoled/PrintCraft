@@ -1,0 +1,50 @@
+{
+  "replace": false,
+  "values": [
+    "printcraft:steel_blend",
+    {
+      "id": "#c:dusts/steel",
+      "required": false
+    },
+    {
+      "id": "#c:steel_dusts",
+      "required": false
+    },
+    {
+      "id": "techreborn:steel_dust",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:steel_dust",
+      "required": false
+    },
+    {
+      "id": "indrev:steel_dust",
+      "required": false
+    },
+    {
+      "id": "oritech:steel_dust",
+      "required": false
+    },
+    {
+      "id": "gtceu:steel_dust",
+      "required": false
+    },
+    {
+      "id": "mekanism:dust_steel",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:dust_steel",
+      "required": false
+    },
+    {
+      "id": "thermal:steel_dust",
+      "required": false
+    },
+    {
+      "id": "galacticraft:steel_dust",
+      "required": false
+    }
+  ]
+}

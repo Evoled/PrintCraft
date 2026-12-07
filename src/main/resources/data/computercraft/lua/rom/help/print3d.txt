@@ -1,0 +1,14 @@
+print3d sends G-code to a PrintCraft 3D printer attached to this computer.
+
+Put your .gcode file on a floppy disk (in a disk drive) and run:
+  print3d disk/myfile.gcode --wait
+
+Commands:
+  print3d <file> [--start] [--wait]  Load a G-code file. --start begins printing, --wait shows progress.
+  print3d status                      Printer state, temperature and progress.
+  print3d spools                      Filament loaded in the printer or AMS.
+  print3d watch                       Live progress bar.
+  print3d start|pause|resume|cancel|unload
+
+Tip: floppy disk files live in saves/<world>/computercraft/disk/<id>/ on your PC,
+so you can copy G-code straight onto a disk from your file explorer.

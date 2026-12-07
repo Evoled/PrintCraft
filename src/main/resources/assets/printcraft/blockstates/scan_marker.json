@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "printcraft:block/scan_marker"
+    }
+  }
+}

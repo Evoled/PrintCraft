@@ -1,0 +1,215 @@
+plugins {
+    id 'fabric-loom' version "${loom_version}"
+    id 'maven-publish'
+}
+
+version = project.mod_version
+group = project.maven_group
+
+base {
+    archivesName = project.archives_base_name
+}
+
+repositories {
+    maven {
+        name = 'SquidDev (CC:Tweaked)'
+        url = 'https://maven.squiddev.cc'
+        content { includeGroup('cc.tweaked') }
+    }
+    // Iris + Sodium for testing shader packs in the dev client (Modrinth's Maven mirror)
+    exclusiveContent {
+        forRepository {
+            maven {
+                name = 'Modrinth'
+                url = 'https://api.modrinth.com/maven'
+            }
+        }
+        filter { includeGroup('maven.modrinth') }
+    }
+    // Veil (dynamic point / spot lights) and its libraries
+    maven {
+        name = 'BlameJared'
+        url = 'https://maven.blamejared.com'
+        content {
+            includeGroup('foundry.veil')
+            includeGroup('gg.moonflower')
+            includeGroup('io.github.ocelot')
+            includeGroup('mezz.jei')
+            includeGroup('net.mezzdev.config') // JEI's config library
+        }
+    }
+}
+
+sourceSets {
+    // Stand-ins for the few classes PrintCraft uses from Iris (handheld light) and Veil (dynamic lights),
+    // compiled against but never shipped: the real ones come from those mods at runtime, and PrintCraft
+    // only touches them when the mod is installed. Lets PrintCraft build without downloading them.
+    compatStubs {
+        java.srcDir 'src/compatStubs/java'
+    }
+}
+
+configurations {
+    // the raw Iris jar, only read to unpack its bundled libraries (see dependencies)
+    irisJar { transitive = false }
+}
+
+loom {
+    accessWidenerPath = file("src/main/resources/printcraft.accesswidener")
+}
+
+dependencies {
+    minecraft "com.mojang:minecraft:${project.minecraft_version}"
+    // Official Mojang names: the same names Minecraft 26.1+ ships with, and what NeoForge uses,
+    // so porting is mostly copy-paste.
+    mappings loom.officialMojangMappings()
+    modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
+
+    // CC:Tweaked is optional: compile against its API, and load it in the dev client for testing.
+    modCompileOnly "cc.tweaked:cc-tweaked-${project.minecraft_version}-fabric-api:${project.cc_version}"
+    modLocalRuntime "cc.tweaked:cc-tweaked-${project.minecraft_version}-fabric:${project.cc_version}"
+
+    // Team Reborn Energy is optional: lets other tech mods' cables power printers.
+    // Loom makes these configurations later in the build, so look them up lazily
+    compatStubsCompileOnly files({ configurations.getByName('minecraftNamedCompile') + configurations.getByName('minecraftLibraries') })
+    compileOnly sourceSets.compatStubs.output
+
+    modCompileOnly "teamreborn:energy:${project.tr_energy_version}"
+    modLocalRuntime "teamreborn:energy:${project.tr_energy_version}"
+
+    // Iris (shaders) and Sodium (which Iris needs) in the dev client only, never in the built jar,
+    // so the LabPBR materials can be checked with a shader pack. Drop a pack zip into run/shaderpacks.
+    // Turn off with use_iris=false in gradle.properties.
+    // JEI (recipe viewer) in the dev client: shows every crafting / smelting recipe. use_jei=false to skip.
+    if (project.findProperty('use_jei') != 'false') {
+        modLocalRuntime "mezz.jei:jei-${project.minecraft_version}-fabric:${project.jei_version}"
+    }
+
+    // Veil + VILC: real spot / point lights that also show with Iris shader packs (PrintCraft's phone
+    // flashlight becomes a beam). Dev client only. Turn off with use_veil=false.
+    if (project.findProperty('use_veil') != 'false') {
+        modLocalRuntime("foundry.veil:veil-fabric-${project.minecraft_version}:${project.veil_version}") {
+            exclude group: 'net.fabricmc'
+            exclude group: 'net.fabricmc.fabric-api'
+        }
+        if (project.findProperty('use_iris') != 'false') {
+            // VILC draws Veil's lights inside Iris shader packs; needs YM Duct Tape
+            modLocalRuntime "maven.modrinth:ym-ducttape:${project.ym_ducttape_version}"
+            modLocalRuntime "maven.modrinth:veil-iris-lights-compat:${project.vilc_version}"
+        }
+    }
+
+    if (project.findProperty('use_iris') != 'false') {
+        modLocalRuntime "maven.modrinth:sodium:${project.sodium_version}"
+        modLocalRuntime "maven.modrinth:iris:${project.iris_version}"
+        // Iris bundles its shader libraries (jcpp, glsl-transformer, antlr) inside its jar, but the dev
+        // client doesn't load jars nested in a Modrinth download. Unpack them from the Iris jar itself,
+        // so they always match the Iris version, and put them on the dev classpath.
+        irisJar "maven.modrinth:iris:${project.iris_version}"
+        localRuntime files({
+            zipTree(configurations.irisJar.singleFile).matching {
+                include 'META-INF/jars/*jcpp*.jar', 'META-INF/jars/*glsl-transformer*.jar',
+                        'META-INF/jars/*antlr4-runtime*.jar'
+            }.files
+        })
+    }
+}
+
+processResources {
+    inputs.property "version", project.version
+    inputs.property "minecraft_version", project.minecraft_version
+    inputs.property "loader_version", project.loader_version
+    filteringCharset "UTF-8"
+
+    filesMatching("fabric.mod.json") {
+        expand "version": project.version,
+                "minecraft_version": project.minecraft_version,
+                "loader_version": project.loader_version
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    it.options.release = 21
+    it.options.encoding = "UTF-8"
+}
+
+java {
+    withSourcesJar()
+    sourceCompatibility = JavaVersion.VERSION_21
+    targetCompatibility = JavaVersion.VERSION_21
+}
+
+jar {
+    from("LICENSE") {
+        rename { "${it}_${project.base.archivesName.get()}" }
+    }
+}
+
+// ---------------------------------------------------------------------------------------------------
+// Dev-client fix for Iris 1.8.14+ (built with Loom's "static" mixin remapping): two of its mixins name
+// their target method without a descriptor (e.g. "Lnet/.../LevelRenderer;renderSnowAndRain"). A normal
+// game is fine with that, but Fabric Loader's development remapper crashes on it ("desc" is null). Iris's
+// own refmap knows the full descriptor, so after Loom has remapped the dev copy of Iris we add those
+// short selectors to its refmap, pointing at the same entries. Only the dev copy in .gradle/loom-cache
+// is touched; nothing here goes into PrintCraft's jar.
+// ---------------------------------------------------------------------------------------------------
+def patchDevRefmaps(File root) {
+    if (!root.exists()) {
+        return
+    }
+    root.eachFileRecurse { File jar ->
+        if (!jar.name.endsWith('.jar') || !jar.path.replace('\\', '/').contains('/iris')) {
+            return
+        }
+        def fs = java.nio.file.FileSystems.newFileSystem(jar.toPath(), (ClassLoader) null)
+        try {
+            def refmapPath = fs.getPath('iris.refmap.json')
+            if (!java.nio.file.Files.exists(refmapPath)) {
+                return
+            }
+            def refmap = new groovy.json.JsonSlurper().parse(java.nio.file.Files.readAllBytes(refmapPath))
+            def tables = [refmap.mappings] + ((refmap.data ?: [:]).values() as List)
+            int added = 0
+            (refmap.mappings as Map).each { String mixinClass, Map entries ->
+                def classPath = fs.getPath(mixinClass + '.class')
+                if (!java.nio.file.Files.exists(classPath)) {
+                    return
+                }
+                String text = new String(java.nio.file.Files.readAllBytes(classPath), 'ISO-8859-1')
+                def m = text =~ /\u0001([\u0000-ÿ]{2})(L[A-Za-z0-9_\/$]+;[A-Za-z0-9_$<>]+)/
+                while (m.find()) {
+                    int len = ((m.group(1).charAt(0) as int) << 8) | (m.group(1).charAt(1) as int)
+                    String selector = m.group(2)
+                    if (len != selector.length() || entries.containsKey(selector)) {
+                        continue
+                    }
+                    def full = entries.keySet().findAll { it.startsWith(selector + '(') }
+                    if (full.size() != 1) {
+                        continue
+                    }
+                    String key = full.first()
+                    tables.each { Map table ->
+                        Map perClass = table?.get(mixinClass) as Map
+                        if (perClass != null && perClass.containsKey(key)) {
+                            perClass.put(selector, perClass.get(key))
+                        }
+                    }
+                    added++
+                }
+            }
+            if (added > 0) {
+                java.nio.file.Files.write(refmapPath, groovy.json.JsonOutput.toJson(refmap).getBytes('UTF-8'))
+                logger.lifecycle("PrintCraft: patched ${added} Iris mixin selector(s) for the dev client in ${jar.name}")
+            }
+        } finally {
+            fs.close()
+        }
+    }
+}
+
+afterEvaluate {
+    if (project.findProperty('dev_refmap_fix') != 'false') {
+        patchDevRefmaps(file(project.findProperty('dev_refmap_fix_dir') ?: '.gradle/loom-cache/remapped_mods'))
+    }
+}

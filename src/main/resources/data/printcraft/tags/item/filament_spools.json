@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "printcraft:abs_spool",
+    "printcraft:carbon_spool",
+    "printcraft:empty_spool",
+    "printcraft:metal_spool",
+    "printcraft:mineral_spool",
+    "printcraft:petg_spool",
+    "printcraft:pla_spool",
+    "printcraft:tpu_spool"
+  ]
+}

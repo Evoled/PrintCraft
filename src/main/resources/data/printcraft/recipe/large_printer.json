@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "HPH",
+    "SIS",
+    "HCH"
+  ],
+  "key": {
+    "H": {
+      "tag": "c:storage_blocks/iron"
+    },
+    "P": {
+      "tag": "c:glass_panes"
+    },
+    "S": {
+      "tag": "printcraft:steel_ingots"
+    },
+    "I": {
+      "item": "printcraft:industrial_printer"
+    },
+    "C": {
+      "item": "minecraft:comparator"
+    }
+  },
+  "result": {
+    "id": "printcraft:large_printer",
+    "count": 1
+  }
+}

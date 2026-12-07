@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=south": {
+      "model": "printcraft:block/basic_printer"
+    },
+    "facing=west": {
+      "model": "printcraft:block/basic_printer",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "printcraft:block/basic_printer",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "printcraft:block/basic_printer",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "OSO",
+    "IPI",
+    "IRI"
+  ],
+  "key": {
+    "O": {
+      "item": "minecraft:observer"
+    },
+    "S": {
+      "item": "printcraft:scanner_3d"
+    },
+    "I": {
+      "tag": "c:ingots/iron"
+    },
+    "P": {
+      "item": "printcraft:prismatic_shard"
+    },
+    "R": {
+      "tag": "c:storage_blocks/redstone"
+    }
+  },
+  "result": {
+    "id": "printcraft:area_scanner",
+    "count": 1
+  }
+}

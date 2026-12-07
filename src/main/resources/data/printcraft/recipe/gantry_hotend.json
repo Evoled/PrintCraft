@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BDB",
+    "AHA",
+    " A "
+  ],
+  "key": {
+    "B": {
+      "item": "printcraft:printed_gantry_bracket"
+    },
+    "D": {
+      "item": "printcraft:printed_fan_duct"
+    },
+    "A": {
+      "item": "printcraft:reinforced_alloy"
+    },
+    "H": {
+      "item": "printcraft:high_flow_hotend"
+    }
+  },
+  "result": {
+    "id": "printcraft:gantry_hotend",
+    "count": 1
+  }
+}

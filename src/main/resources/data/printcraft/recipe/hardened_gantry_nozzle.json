@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " S ",
+    "SGS",
+    " D "
+  ],
+  "key": {
+    "S": {
+      "item": "printcraft:hardened_steel_ingot"
+    },
+    "G": {
+      "item": "printcraft:gantry_nozzle"
+    },
+    "D": {
+      "tag": "c:gems/diamond"
+    }
+  },
+  "result": {
+    "id": "printcraft:hardened_gantry_nozzle",
+    "count": 1
+  }
+}
