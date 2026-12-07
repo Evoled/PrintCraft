@@ -1,0 +1,11 @@
+# Normalise line endings in the repo; check out scripts the way each OS needs them
+* text=auto
+*.bat text eol=crlf
+*.cmd text eol=crlf
+gradlew text eol=lf
+*.sh text eol=lf
+
+# Binary files
+*.png binary
+*.jar binary
+*.zip binary

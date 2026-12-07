@@ -1,0 +1,75 @@
+name: Release
+
+# Make a release by pushing a version tag:
+#   git tag v0.2.0 && git push origin v0.2.0
+# (or in IntelliJ: Git > New Tag, then Git > Push with "Push tags" ticked)
+# You can also publish a release on GitHub's Releases page with a new v* tag, or run this workflow by hand.
+# The jar is built with the tag's version (v0.2.0 -> printcraft-0.2.0.jar) and attached to the release.
+
+on:
+  push:
+    tags: [ "v*" ]
+  release:
+    types: [ published ]
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Version to release, e.g. 0.2.0 (a tag v<version> is created)"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Work out the version
+        id: ver
+        shell: bash
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            TAG="v${{ github.event.inputs.version }}"
+          elif [ "${{ github.event_name }}" = "release" ]; then
+            TAG="${{ github.event.release.tag_name }}"
+          else
+            TAG="${GITHUB_REF_NAME}"
+          fi
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+          echo "version=${TAG#v}" >> "$GITHUB_OUTPUT"
+          case "$TAG" in *-alpha*|*-beta*|*-rc*|*-pre*) echo "prerelease=true" >> "$GITHUB_OUTPUT" ;; *) echo "prerelease=false" >> "$GITHUB_OUTPUT" ;; esac
+
+      - name: Set up JDK 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Build
+        run: >
+          ./gradlew build --no-daemon
+          -Pmod_version=${{ steps.ver.outputs.version }}
+          -Puse_iris=false -Puse_veil=false -Puse_jei=false -Pdev_refmap_fix=false
+
+      - name: Publish the GitHub release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ steps.ver.outputs.tag }}
+          name: PrintCraft ${{ steps.ver.outputs.version }} (Minecraft 1.21.1, Fabric)
+          prerelease: ${{ steps.ver.outputs.prerelease }}
+          generate_release_notes: true
+          body: |
+            **Requires:** Minecraft 1.21.1, Fabric Loader 0.16.14+, Fabric API.
+            **Optional:** CC:Tweaked, Team Reborn Energy, Iris, Veil + VILC, JEI.
+
+            Download `printcraft-${{ steps.ver.outputs.version }}.jar` below and drop it in your `mods` folder.
+          files: |
+            build/libs/printcraft-${{ steps.ver.outputs.version }}.jar
+          fail_on_unmatched_files: true
