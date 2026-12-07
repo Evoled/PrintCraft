@@ -10,23 +10,26 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
       - name: Set up JDK 21
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v5
         with:
           distribution: temurin
           java-version: 21
 
       - name: Set up Gradle
-        uses: gradle/actions/setup-gradle@v4
+        uses: gradle/actions/setup-gradle@v5
+
+      - name: Make gradlew executable
+        run: chmod +x gradlew
 
       # The dev-only test mods (Iris, Sodium, Veil, VILC, JEI) aren't needed to build the mod jar
       - name: Build
         run: ./gradlew build --no-daemon -Puse_iris=false -Puse_veil=false -Puse_jei=false -Pdev_refmap_fix=false
 
       - name: Upload jar
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: printcraft
           path: build/libs/*.jar
